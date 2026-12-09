@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://b0fv64q7j0wf5"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_xrivr"]
+height = 6.4057617
+
+[node name="Jayce\'s E" type="Area3D" unique_id=1422625759]
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="." unique_id=1600573838]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=623511525]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.09008789, 0)
+shape = SubResource("CapsuleShape3D_xrivr")

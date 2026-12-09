@@ -1,0 +1,193 @@
+[gd_scene format=3 uid="uid://cn1hrftkd245w"]
+
+[ext_resource type="Script" uid="uid://cjcmdq6ye21eg" path="res://code/enemies/TheAssMonster.cs" id="1_0bvty"]
+[ext_resource type="Texture2D" uid="uid://crn2fcypp2v36" path="res://images/enemies/anomaly/tył/1.png" id="2_xun0c"]
+[ext_resource type="Texture2D" uid="uid://jqaopxeopmue" path="res://images/enemies/anomaly/tył/2.png" id="3_p0pkf"]
+[ext_resource type="Texture2D" uid="uid://bhs8xaxlwfrc8" path="res://images/enemies/anomaly/tył/3.png" id="4_gismo"]
+[ext_resource type="Texture2D" uid="uid://bdt0hahefnfkl" path="res://images/enemies/anomaly/tył/4.png" id="5_p2hky"]
+[ext_resource type="Texture2D" uid="uid://dqdnxffrj5g7r" path="res://images/enemies/anomaly/lewo-góra/1.png" id="6_iu20k"]
+[ext_resource type="Texture2D" uid="uid://cnjflsuivyqu2" path="res://images/enemies/anomaly/lewo-góra/2.png" id="7_wuf1l"]
+[ext_resource type="Texture2D" uid="uid://hcbkgyinnmvk" path="res://images/enemies/anomaly/lewo-góra/3.png" id="8_3m3od"]
+[ext_resource type="Texture2D" uid="uid://wq51sf88qs2i" path="res://images/enemies/anomaly/lewo-góra/4.png" id="9_44b4x"]
+[ext_resource type="Texture2D" uid="uid://db7ufgq8rcjdo" path="res://images/enemies/anomaly/prawo-góra/1.png" id="10_w6jdh"]
+[ext_resource type="Texture2D" uid="uid://bd1e0awcauyt" path="res://images/enemies/anomaly/prawo-góra/2.png" id="11_8rb41"]
+[ext_resource type="Texture2D" uid="uid://cbp1nam0kq1pi" path="res://images/enemies/anomaly/prawo-góra/3.png" id="12_y6hdf"]
+[ext_resource type="Texture2D" uid="uid://80j0ovma8wo8" path="res://images/enemies/anomaly/prawo-góra/4.png" id="13_h43b4"]
+[ext_resource type="Texture2D" uid="uid://dwwni6bn7hmjx" path="res://images/enemies/anomaly/przód/1.png" id="14_onoke"]
+[ext_resource type="Texture2D" uid="uid://kivnfl1snra8" path="res://images/enemies/anomaly/przód/2.png" id="15_k8mep"]
+[ext_resource type="Texture2D" uid="uid://di50281wrwngi" path="res://images/enemies/anomaly/przód/3.png" id="16_p0oxu"]
+[ext_resource type="Texture2D" uid="uid://cnsl5sexowlev" path="res://images/enemies/anomaly/przód/4.png" id="17_s5115"]
+[ext_resource type="Texture2D" uid="uid://jkre3q7h2y6l" path="res://images/enemies/anomaly/lewo-dół/1.png" id="18_staow"]
+[ext_resource type="Texture2D" uid="uid://c3cmg2wy0snf8" path="res://images/enemies/anomaly/lewo-dół/2.png" id="19_gjtco"]
+[ext_resource type="Texture2D" uid="uid://b6wt2d3f71rdu" path="res://images/enemies/anomaly/lewo-dół/3.png" id="20_46pap"]
+[ext_resource type="Texture2D" uid="uid://cq0if4cf7l0ig" path="res://images/enemies/anomaly/lewo-dół/4.png" id="21_gfv4g"]
+[ext_resource type="Texture2D" uid="uid://uafn5td7m7eq" path="res://images/enemies/anomaly/prawo-dół/1.png" id="22_bht38"]
+[ext_resource type="Texture2D" uid="uid://b8xuhk4xw4y6u" path="res://images/enemies/anomaly/prawo-dół/2.png" id="23_fph8y"]
+[ext_resource type="Texture2D" uid="uid://fvabddc17jji" path="res://images/enemies/anomaly/prawo-dół/3.png" id="24_8f2xq"]
+[ext_resource type="Texture2D" uid="uid://cbec4t13wx6nq" path="res://images/enemies/anomaly/prawo-dół/4.png" id="25_vbjhi"]
+[ext_resource type="Texture2D" uid="uid://b5olvp8es1p56" path="res://images/enemies/anomaly/lewo/1.png" id="26_h5mw5"]
+[ext_resource type="Texture2D" uid="uid://c8rhvm322d6hy" path="res://images/enemies/anomaly/lewo/2.png" id="27_7rsv7"]
+[ext_resource type="Texture2D" uid="uid://dms1b2l7ly0kj" path="res://images/enemies/anomaly/lewo/3.png" id="28_3v52p"]
+[ext_resource type="Texture2D" uid="uid://bm4jr4nc4dd6t" path="res://images/enemies/anomaly/lewo/4.png" id="29_sarq6"]
+[ext_resource type="Texture2D" uid="uid://ctrdd4o8i437t" path="res://images/enemies/anomaly/prawo/1.png" id="30_bi33s"]
+[ext_resource type="Texture2D" uid="uid://ds76he1f1r6oa" path="res://images/enemies/anomaly/prawo/2.png" id="31_nfcol"]
+[ext_resource type="Texture2D" uid="uid://c8ui4lkvn0m1v" path="res://images/enemies/anomaly/prawo/3.png" id="32_5345o"]
+[ext_resource type="Texture2D" uid="uid://boasdfinv82kc" path="res://images/enemies/anomaly/prawo/4.png" id="33_ovf70"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_13qdw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_xun0c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_p0pkf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_gismo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_p2hky")
+}],
+"loop": 1,
+"name": &"Back",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_iu20k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_wuf1l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_3m3od")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_44b4x")
+}],
+"loop": 1,
+"name": &"Back-Left",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_w6jdh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_8rb41")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_y6hdf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_h43b4")
+}],
+"loop": 1,
+"name": &"Back-Right",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_onoke")
+}, {
+"duration": 1.5,
+"texture": ExtResource("15_k8mep")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_p0oxu")
+}, {
+"duration": 1.5,
+"texture": ExtResource("17_s5115")
+}],
+"loop": 1,
+"name": &"Front",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("18_staow")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_gjtco")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_46pap")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_gfv4g")
+}],
+"loop": 1,
+"name": &"Front-Left",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("22_bht38")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_fph8y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_8f2xq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_vbjhi")
+}],
+"loop": 1,
+"name": &"Front-Right",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("26_h5mw5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_7rsv7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_3v52p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_sarq6")
+}],
+"loop": 1,
+"name": &"Left",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("30_bi33s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_nfcol")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_5345o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_ovf70")
+}],
+"loop": 1,
+"name": &"Right",
+"speed": 6.0
+}]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_xrivr"]
+radius = 2.5898438
+height = 6.161133
+
+[node name="TheAnnomaly" type="CharacterBody3D" unique_id=1401760308 node_paths=PackedStringArray("Sprite")]
+script = ExtResource("1_0bvty")
+Sprite = NodePath("AnimatedSprite3D")
+
+[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="." unique_id=939185667]
+billboard = 1
+sprite_frames = SubResource("SpriteFrames_13qdw")
+animation = &"Front"
+frame = 2
+frame_progress = 0.16493385
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=967843354]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.0805664, 0)
+shape = SubResource("CapsuleShape3D_xrivr")

@@ -8,12 +8,22 @@ public partial class Skills : Node3D
 
 	public override void _Process(double delta)
 	{
+	 Vector2 mousePos = GetViewport().GetMousePosition(); //new. Mouse position
+
 		 if (Input.IsActionJustPressed("Ability1"))
   		  {
-			
 			ShootFireball();
 	   	  }
 	
+	if (Input.IsActionJustPressed("Ability2"))
+  		  {
+			SpawnField();
+	   	  }
+	}
+
+	private void SpawnField()
+	{
+		//here goes jayce
 	}
 	private void ShootFireball()
 	{

@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://d08trimqublnr" path="res://images/placeholders/placeholder ściany.png" id="2_gnanb"]
 [ext_resource type="Texture2D" uid="uid://bjmpnoca7h68l" path="res://images/wallnew.png" id="2_rcakk"]
 [ext_resource type="Texture2D" uid="uid://bqqt4fhypn0cv" path="res://images/floor.png" id="3_h2sbk"]
+[ext_resource type="PackedScene" uid="uid://cn1hrftkd245w" path="res://prefabs/Ass-Monster.tscn" id="5_rcakk"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_mhcf7"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -53,7 +54,7 @@ size = Vector3(1, 11.712021, 11.604675)
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=956411499]
 environment = SubResource("Environment_h2sbk")
 
-[node name="Vinyl_FP_Horror" parent="." unique_id=516966861 instance=ExtResource("1_t0mh1")]
+[node name="Vinyl_FP_Horror" parent="." unique_id=516966861 groups=["player"] instance=ExtResource("1_t0mh1")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36.412, 10.519531, 84.08924)
 SprintMultiplier = 10.09
 
@@ -476,7 +477,5 @@ transform = Transform3D(-2.6226834e-08, 0, -1, 0, 0.6, 0, 0.6, 0, -4.371139e-08,
 shaded = true
 texture = ExtResource("2_gnanb")
 
-[node name="TheAnnomaly" type="CharacterBody3D" parent="." unique_id=1430349746]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.07391, 6.6271195, 80.940544)
-
-[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="TheAnnomaly" unique_id=41166632]
+[node name="TheAnnomaly" parent="." unique_id=1401760308 instance=ExtResource("5_rcakk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36.72378, 6.6271214, 78.694115)
