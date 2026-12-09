@@ -46,6 +46,9 @@ size = Vector3(32.666412, 0.17010498, 2.2478027)
 [sub_resource type="BoxShape3D" id="BoxShape3D_cnbba"]
 size = Vector3(2.2675934, 4.310791, 3.7944336)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_bn7ai"]
+size = Vector3(35.55939, 0.17010498, 2.2478027)
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_8225s"]
 size = Vector3(23.3005, 0.82702637, 2.279358)
 
@@ -280,8 +283,8 @@ transform = Transform3D(1, 0, 0, 0, 6.55644, 0, 0, 0, 14.009037, 0.553772, -3.65
 mesh = SubResource("BoxMesh_cnbba")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="platformy/platforma3" unique_id=1001369594]
-transform = Transform3D(1, 0, 0, 0, 0.42, 0, 0, 0, 0.42, 0.5827942, -0.020050049, -1.5562744)
-shape = SubResource("BoxShape3D_aw5bv")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5828247, -0.020050049, -1.5562747)
+shape = SubResource("BoxShape3D_bn7ai")
 
 [node name="platforma4" type="StaticBody3D" parent="platformy" unique_id=79062950]
 transform = Transform3D(0.58657485, 0, 0, 0, -0.40404975, 0, 0, 0, 0.9999996, 61.369034, -9.64892, 0.4251444)
