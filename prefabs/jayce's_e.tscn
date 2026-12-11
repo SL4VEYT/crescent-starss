@@ -1,12 +1,24 @@
 [gd_scene format=3 uid="uid://b0fv64q7j0wf5"]
 
-[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_xrivr"]
-height = 6.4057617
+[ext_resource type="Texture2D" uid="uid://e345rieixq72" path="res://Interface/HP/tlo.png" id="1_8vdjd"]
+[ext_resource type="Script" uid="uid://bpywm0ec2m4t5" path="res://code/JaycesE.cs" id="1_e824y"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_e824y"]
+size = Vector3(1, 5.112854, 5.505615)
 
 [node name="Jayce\'s E" type="Area3D" unique_id=1422625759]
-
-[node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="." unique_id=1600573838]
+collision_layer = 0
+collision_mask = 14
+script = ExtResource("1_e824y")
+VelocityScale = 5.0
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=623511525]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.09008789, 0)
-shape = SubResource("CapsuleShape3D_xrivr")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.052215576, -0.1361084)
+shape = SubResource("BoxShape3D_e824y")
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=859419498]
+transform = Transform3D(-0.0068119676, 0.9999768, 0, -0.9999768, -0.0068119676, 0, 0, 0, 1, 0, 0, 0)
+texture = ExtResource("1_8vdjd")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
+[connection signal="area_exited" from="." to="." method="_on_area_exited"]

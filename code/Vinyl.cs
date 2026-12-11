@@ -13,7 +13,7 @@ public partial class Vinyl : CharacterBody3D
     [ExportGroup("Jump Thingies")]
     [Export] public float CoyoteTime = 0.15f;    
     [Export] public float JumpBufferTime = 0.15f;
-  
+    public float SpeedBoostMultiplier { get; set; } = 1f;
     private CombatManager combatManager;
     private float coyoteTimer = 0.0f;
     private float jumpBufferTimer = 0.0f;
@@ -59,7 +59,7 @@ public partial class Vinyl : CharacterBody3D
 
         if (direction != 0f)
         {
-            velocity.X = direction * Speed;
+            velocity.X = direction * Speed * SpeedBoostMultiplier;
             if (animPlayer != null)
             {
                 animPlayer.Play("run_old"); 

@@ -527,3 +527,4 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 57.556953, -31.053637, -1.436
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.702524, 2.5104213, -1.0701051)
 
 [node name="Jayce\'s E" parent="." unique_id=1422625759 instance=ExtResource("10_x5qou")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.463442, 4.002161, -0.8777199)
