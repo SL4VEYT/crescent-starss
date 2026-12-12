@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bqqt4fhypn0cv"
-path.s3tc="res://.godot/imported/floor.png-0cf85dd8e2b8cac82d47c4b2e6fc097b.s3tc.ctex"
+uid="uid://bjmpnoca7h68l"
+path.s3tc="res://.godot/imported/wallnew.png-e3b34b7073974d6ec08a164f823c14a5.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://images/floor.png"
-dest_files=["res://.godot/imported/floor.png-0cf85dd8e2b8cac82d47c4b2e6fc097b.s3tc.ctex"]
+source_file="res://images/horror/wallnew.png"
+dest_files=["res://.godot/imported/wallnew.png-e3b34b7073974d6ec08a164f823c14a5.s3tc.ctex"]
 
 [params]
 

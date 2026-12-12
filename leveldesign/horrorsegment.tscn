@@ -2,8 +2,8 @@
 
 [ext_resource type="PackedScene" uid="uid://bfg30e418sgjs" path="res://vinyl_fp_horror.tscn" id="1_t0mh1"]
 [ext_resource type="Texture2D" uid="uid://d08trimqublnr" path="res://images/placeholders/placeholder ściany.png" id="2_gnanb"]
-[ext_resource type="Texture2D" uid="uid://bjmpnoca7h68l" path="res://images/wallnew.png" id="2_rcakk"]
-[ext_resource type="Texture2D" uid="uid://bqqt4fhypn0cv" path="res://images/floor.png" id="3_h2sbk"]
+[ext_resource type="Texture2D" uid="uid://bjmpnoca7h68l" path="res://images/horror/wallnew.png" id="2_rcakk"]
+[ext_resource type="Texture2D" uid="uid://bqqt4fhypn0cv" path="res://images/horror/floor.png" id="3_h2sbk"]
 [ext_resource type="PackedScene" uid="uid://cn1hrftkd245w" path="res://prefabs/Ass-Monster.tscn" id="5_rcakk"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_mhcf7"]

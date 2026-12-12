@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b1xp5gpjd05ij"]
 
-[ext_resource type="Texture2D" uid="uid://cko3fl065tvnv" path="res://images/sciana_horror.png" id="1_va53u"]
+[ext_resource type="Texture2D" uid="uid://cko3fl065tvnv" path="res://images/horror/sciana_horror.png" id="1_va53u"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_fmxcx"]
 size = Vector3(1, 11.513123, 11.604675)

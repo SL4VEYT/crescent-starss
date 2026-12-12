@@ -1,5 +1,6 @@
 using Godot;
 using System;
+using System.Collections.Generic;
 
 public partial class Vinyl : CharacterBody3D
 {
@@ -17,11 +18,27 @@ public partial class Vinyl : CharacterBody3D
     private CombatManager combatManager;
     private float coyoteTimer = 0.0f;
     private float jumpBufferTimer = 0.0f;
-   
+    private readonly List<Node3D> _colliders = new();
         public override void _Ready()
     {
         combatManager = GetNode<CombatManager>("CombatManager");
     }
+    private void FindColliders(Node root)
+{
+    foreach (Node n in root.GetChildren())
+    {
+        if (n is CollisionShape3D or Area3D)
+            _colliders.Add((Node3D)n);
+        FindColliders(n);
+    }
+}
+
+private void FlipColliders(bool left)
+{
+    float s = left ? -1f : 1f;
+    foreach (Node3D c in _colliders)
+        c.Position = new Vector3(Mathf.Abs(c.Position.X) * s, c.Position.Y, c.Position.Z);
+}
 	    public override void _PhysicsProcess(double delta)  //here it starts
 	{
 		Vector3 velocity = Velocity;
@@ -81,10 +98,12 @@ public partial class Vinyl : CharacterBody3D
         if (direction < 0f)
     {
             sprite.FlipH = true; // Face left
+            FlipColliders(true);
     }
         else if (direction > 0f)
     {
             sprite.FlipH = false; // Face right
+            FlipColliders(false);
     }
     
 

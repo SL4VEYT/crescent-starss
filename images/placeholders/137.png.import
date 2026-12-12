@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bjmpnoca7h68l"
-path.s3tc="res://.godot/imported/wallnew.png-62015d66fc89d89c86f059bfad8616f6.s3tc.ctex"
+uid="uid://bkw81iopxj0gw"
+path.s3tc="res://.godot/imported/137.png-4e05b5d794c70fd685c3df216e453957.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://images/wallnew.png"
-dest_files=["res://.godot/imported/wallnew.png-62015d66fc89d89c86f059bfad8616f6.s3tc.ctex"]
+source_file="res://images/placeholders/137.png"
+dest_files=["res://.godot/imported/137.png-4e05b5d794c70fd685c3df216e453957.s3tc.ctex"]
 
 [params]
 

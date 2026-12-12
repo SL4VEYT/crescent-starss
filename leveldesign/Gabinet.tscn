@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://c1koib1ee0fcj"]
+
+[ext_resource type="Texture2D" uid="uid://d08trimqublnr" path="res://images/placeholders/placeholder ściany.png" id="1_2k6mt"]
+
+[node name="Node2D" type="Node2D" unique_id=1830336202]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=58506620]
+position = Vector2(303, 221.00002)
+scale = Vector2(0.15989584, 0.15989584)
+texture = ExtResource("1_2k6mt")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1706033815]
+visible = false
+position = Vector2(577, 322)
