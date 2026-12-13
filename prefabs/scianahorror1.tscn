@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://ceda5kwcfsga7"]
+
+[ext_resource type="Texture2D" uid="uid://bjmpnoca7h68l" path="res://images/horror/wallnew.png" id="1_iwqkb"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_65oui"]
+albedo_texture = ExtResource("1_iwqkb")
+
+[sub_resource type="QuadMesh" id="QuadMesh_njqwk"]
+material = SubResource("StandardMaterial3D_65oui")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_wi6ju"]
+size = Vector3(0.23242188, 11.135376, 11.565796)
+
+[node name="wallonmesh" type="StaticBody3D" unique_id=1660721423]
+collision_mask = 0
+metadata/_edit_group_ = true
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=598115406]
+transform = Transform3D(-5.029822e-07, 0, -0.9999995, 0, 11.506891, 0, 11.506891, 0, -4.3711367e-08, -0.09716797, -0.3960209, 0)
+mesh = SubResource("QuadMesh_njqwk")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2027312086]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0625, -0.44903564, -0.07940674)
+shape = SubResource("BoxShape3D_wi6ju")

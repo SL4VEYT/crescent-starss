@@ -9,13 +9,12 @@
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_13qdw"]
 height = 1.3452148
 
-[node name="Vinyl_FP_Horror" type="CharacterBody3D" unique_id=516966861 node_paths=PackedStringArray("Hitbox_standing")]
+[node name="Vinyl_FP_Horror" type="CharacterBody3D" unique_id=516966861]
 transform = Transform3D(4.09, 0, 0, 0, 4.09, 0, 0, 0, 4.09, 0, 0, 0)
 collision_layer = 2
 collision_mask = 5
 script = ExtResource("1_6f7oo")
-SprintMultiplier = 1.2
-Hitbox_standing = NodePath("standinghitbox")
+Speed = 16.0
 
 [node name="standinghitbox" type="CollisionShape3D" parent="." unique_id=1505421778]
 shape = SubResource("CapsuleShape3D_xrivr")
@@ -34,8 +33,10 @@ spot_angle = 47.164413
 script = ExtResource("3_812jb")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1070389597]
+transform = Transform3D(24.080986, 0, 0, 0, 24.080986, 0, 0, 0, 24.080986, 0, 0, 0)
+light_energy = 10.03
 distance_fade_enabled = true
-omni_range = 7.561095
+omni_range = 86.226
 omni_attenuation = 2.639
 
 [node name="crouchhitbox" type="CollisionShape3D" parent="." unique_id=347174927]
