@@ -22,3 +22,7 @@ mesh = SubResource("QuadMesh_njqwk")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2027312086]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0625, -0.44903564, -0.07940674)
 shape = SubResource("BoxShape3D_wi6ju")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=891653128]
+transform = Transform3D(-5.029822e-07, 0, 0.9999995, 0, 11.506891, 0, -11.506891, 0, -4.3711367e-08, -0.09716797, -0.3960209, 0)
+mesh = SubResource("QuadMesh_njqwk")
