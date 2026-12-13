@@ -177,9 +177,10 @@ animations = [{
 radius = 2.5898438
 height = 6.161133
 
-[node name="TheAnnomaly" type="CharacterBody3D" unique_id=1401760308 node_paths=PackedStringArray("Sprite")]
+[node name="TheAnnomaly" type="CharacterBody3D" unique_id=1401760308 node_paths=PackedStringArray("Sprite", "PatrolPoints")]
 script = ExtResource("1_0bvty")
 Sprite = NodePath("AnimatedSprite3D")
+PatrolPoints = []
 
 [node name="AnimatedSprite3D" type="AnimatedSprite3D" parent="." unique_id=939185667]
 billboard = 1
@@ -191,3 +192,8 @@ frame_progress = 0.16493385
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=967843354]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -2.0805664, 0)
 shape = SubResource("CapsuleShape3D_xrivr")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=2058315958]
+path_desired_distance = 5.0
+target_desired_distance = 5.0
+debug_enabled = true

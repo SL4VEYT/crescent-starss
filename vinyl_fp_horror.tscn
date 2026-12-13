@@ -34,9 +34,9 @@ script = ExtResource("3_812jb")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1070389597]
 transform = Transform3D(24.080986, 0, 0, 0, 24.080986, 0, 0, 0, 24.080986, 0, 0, 0)
-light_energy = 10.03
+light_energy = 1.159
 distance_fade_enabled = true
-omni_range = 86.226
+omni_range = 7.915
 omni_attenuation = 2.639
 
 [node name="crouchhitbox" type="CollisionShape3D" parent="." unique_id=347174927]
