@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://b5yvn06d1m2s8" path="res://code/enemies/Tringi.cs" id="1_eovrv"]
 [ext_resource type="Texture2D" uid="uid://bkw81iopxj0gw" path="res://images/placeholders/137.png" id="2_w6ss8"]
+[ext_resource type="Script" uid="uid://c6vndl68ce8pb" path="res://code/enemies/Player_detector_reusable.cs" id="2_wf20d"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_xrivr"]
 
@@ -21,6 +22,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.42863065, -0.03319698, 0)
 shape = SubResource("BoxShape3D_xrivr")
 
 [node name="Area3D" type="Area3D" parent="." unique_id=1016111781]
+script = ExtResource("2_wf20d")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=327079165]
 shape = SubResource("SphereShape3D_xrivr")
