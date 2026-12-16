@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bvqqfflfyml57"
-path="res://.godot/imported/the_cube.blend-740790817360269957c4b20f1a97f5ae.scn"
+path="res://.godot/imported/the_cube.blend-253d02db5171bd35e85329c48eb1d1c4.scn"
 
 [deps]
 
-source_file="res://images/bg/the_cube.blend"
-dest_files=["res://.godot/imported/the_cube.blend-740790817360269957c4b20f1a97f5ae.scn"]
+source_file="res://images/bg/outofbounds/the_cube.blend"
+dest_files=["res://.godot/imported/the_cube.blend-253d02db5171bd35e85329c48eb1d1c4.scn"]
 
 [params]
 

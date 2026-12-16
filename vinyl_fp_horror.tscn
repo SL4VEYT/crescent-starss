@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://bfg30e418sgjs"]
 
-[ext_resource type="Script" uid="uid://bpb707l546tlq" path="res://code/VinylFpHorror.cs" id="1_6f7oo"]
-[ext_resource type="Script" uid="uid://e3rx2r48tcpe" path="res://code/Camera3dhorror.cs" id="2_yhwrs"]
-[ext_resource type="Script" uid="uid://dbt3tisxx7waw" path="res://code/Latarka.cs" id="3_812jb"]
+[ext_resource type="Script" uid="uid://bpb707l546tlq" path="res://code/Horror-Section/VinylFpHorror.cs" id="1_6f7oo"]
+[ext_resource type="Script" uid="uid://e3rx2r48tcpe" path="res://code/Horror-Section/Camera3dhorror.cs" id="2_yhwrs"]
+[ext_resource type="Script" uid="uid://dbt3tisxx7waw" path="res://code/Horror-Section/Latarka.cs" id="3_812jb"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_xrivr"]
 

@@ -1,14 +1,76 @@
 [gd_scene format=3 uid="uid://c1koib1ee0fcj"]
 
-[ext_resource type="Texture2D" uid="uid://d08trimqublnr" path="res://images/placeholders/placeholder ściany.png" id="1_2k6mt"]
+[ext_resource type="Texture2D" uid="uid://cimev0phvdt87" path="res://images/bg/Cal/bg.png" id="1_1s4p4"]
+[ext_resource type="Script" uid="uid://donovipmq3odu" path="res://code/Cal's room/Mainbg.cs" id="2_efr5p"]
+[ext_resource type="Shader" uid="uid://o472fa1qiqd8" path="res://code/Cal's room/Gabinet.gdshader" id="2_en16o"]
+[ext_resource type="Texture2D" uid="uid://dkn60025gimkt" path="res://images/bg/Cal/floaties.png" id="2_eqaoc"]
+[ext_resource type="Texture2D" uid="uid://dfwy168r84t5" path="res://images/bg/Cal/coloredfloaties.png" id="3_d3bh3"]
+[ext_resource type="Script" uid="uid://bsildykuabico" path="res://code/Cal's room/Coloredfloaties.cs" id="4_d3bh3"]
+[ext_resource type="Texture2D" uid="uid://dvxhfgngiqcyi" path="res://images/bg/Cal/stars1.png" id="4_en16o"]
+[ext_resource type="Texture2D" uid="uid://dmagcjb0y31mg" path="res://images/bg/Cal/stars2.png" id="5_efr5p"]
+[ext_resource type="Script" uid="uid://dcgim1fo8tw7c" path="res://code/Cal's room/Stars_flicker.cs" id="6_en16o"]
+[ext_resource type="Texture2D" uid="uid://cm6qbrgq31mvq" path="res://images/bg/Cal/stars3.png" id="6_p77p2"]
 
-[node name="Node2D" type="Node2D" unique_id=1830336202]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_d3bh3"]
+shader = ExtResource("2_en16o")
+shader_parameter/opacity = 0.3150000149625
+shader_parameter/scroll_speed = Vector2(0.005, 0.005)
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=58506620]
-position = Vector2(303, 221.00002)
-scale = Vector2(0.15989584, 0.15989584)
-texture = ExtResource("1_2k6mt")
+[node name="Gabinet" type="Node2D" unique_id=1830336202]
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=1706033815]
-visible = false
-position = Vector2(577, 322)
+[node name="Background" type="Node2D" parent="." unique_id=2026798635]
+
+[node name="mainbg" type="Sprite2D" parent="Background" unique_id=58506620]
+position = Vector2(575, 325)
+scale = Vector2(0.9125, 0.91388893)
+texture = ExtResource("1_1s4p4")
+script = ExtResource("2_efr5p")
+Speed = 0.5
+MinScaleY = 1.0
+MaxScaleY = 1.6
+
+[node name="floaties" type="Sprite2D" parent="Background" unique_id=1142646126]
+texture_repeat = 2
+material = SubResource("ShaderMaterial_d3bh3")
+position = Vector2(575, 325)
+scale = Vector2(0.9125, 0.91666675)
+texture = ExtResource("2_eqaoc")
+
+[node name="coloredfloaties" type="Sprite2D" parent="Background" unique_id=1065080565]
+modulate = Color(1, 1, 1, 0.3372549)
+position = Vector2(575, 311.5)
+scale = Vector2(0.9125, 0.9125)
+texture = ExtResource("3_d3bh3")
+script = ExtResource("4_d3bh3")
+Amplitude = 16.0
+Speed = 0.5
+
+[node name="stars1" type="Sprite2D" parent="Background" unique_id=1990557182]
+position = Vector2(575, 318.49997)
+scale = Vector2(0.9125, 0.89305556)
+texture = ExtResource("4_en16o")
+offset = 5.0
+script = ExtResource("6_en16o")
+Speed = 0.8
+offset = 5.0
+MinAlpha = 0.05
+
+[node name="stars2" type="Sprite2D" parent="Background" unique_id=729505441]
+position = Vector2(575, 318.49997)
+scale = Vector2(0.9125, 0.89305556)
+texture = ExtResource("5_efr5p")
+offset = 7.0
+script = ExtResource("6_en16o")
+Speed = 0.8
+offset = 7.0
+MinAlpha = 0.05
+
+[node name="stars3" type="Sprite2D" parent="Background" unique_id=1235716324]
+position = Vector2(575, 318.49997)
+scale = Vector2(0.9125, 0.89305556)
+texture = ExtResource("6_p77p2")
+offset = 3.0
+script = ExtResource("6_en16o")
+Speed = 0.8
+offset = 3.0
+MinAlpha = 0.05

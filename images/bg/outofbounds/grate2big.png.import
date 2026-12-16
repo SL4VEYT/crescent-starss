@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://kvhqa6qmy846"
-path.s3tc="res://.godot/imported/grate3big.png-d0fe50585da70ec359df6b4573e8d16e.s3tc.ctex"
+uid="uid://dbbbsteunspbf"
+path.s3tc="res://.godot/imported/grate2big.png-e32a4ca94d2a0d764987b5af2d50b876.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://images/bg/grate3big.png"
-dest_files=["res://.godot/imported/grate3big.png-d0fe50585da70ec359df6b4573e8d16e.s3tc.ctex"]
+source_file="res://images/bg/outofbounds/grate2big.png"
+dest_files=["res://.godot/imported/grate2big.png-e32a4ca94d2a0d764987b5af2d50b876.s3tc.ctex"]
 
 [params]
 

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cn1hrftkd245w"]
 
-[ext_resource type="Script" uid="uid://cjcmdq6ye21eg" path="res://code/enemies/TheAssMonster.cs" id="1_0bvty"]
+[ext_resource type="Script" uid="uid://cjcmdq6ye21eg" path="res://code/Horror-Section/TheAssMonster.cs" id="1_0bvty"]
 [ext_resource type="Texture2D" uid="uid://crn2fcypp2v36" path="res://images/enemies/anomaly/tył/1.png" id="2_xun0c"]
 [ext_resource type="Texture2D" uid="uid://jqaopxeopmue" path="res://images/enemies/anomaly/tył/2.png" id="3_p0pkf"]
 [ext_resource type="Texture2D" uid="uid://bhs8xaxlwfrc8" path="res://images/enemies/anomaly/tył/3.png" id="4_gismo"]
