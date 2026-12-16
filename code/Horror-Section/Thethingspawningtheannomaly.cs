@@ -5,7 +5,7 @@ public partial class Thethingspawningtheannomaly : Area3D
 
 {
 	[Export] public Area3D thething { get; set; }
-	[Export] public Anomally_get_to_horror a;
+	[Export] public Scene_Changer a;
 	public override void _Ready()
 	{
         BodyEntered += OnBodyEntered;

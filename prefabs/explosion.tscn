@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://newsbcsg3wwx"]
 
 [ext_resource type="Script" uid="uid://dvsywkwulh0vp" path="res://code/MainSection/Explosion.cs" id="1_ah2ku"]
-[ext_resource type="Texture2D" uid="uid://dkin6gx86lad2" path="res://images/placeholders/1634344663466557.png" id="1_psxt3"]
+[ext_resource type="Texture2D" uid="uid://dkin6gx86lad2" path="res://Graphics/placeholders/1634344663466557.png" id="1_psxt3"]
 [ext_resource type="AudioStream" uid="uid://b118532w8nhhc" path="res://sfx/placeholder/deltarune-explosion.mp3" id="3_yp45b"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_xrivr"]

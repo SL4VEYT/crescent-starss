@@ -1,9 +1,10 @@
 [gd_scene format=3 uid="uid://g31dkicbt1t1"]
 
 [ext_resource type="PackedScene" uid="uid://bfg30e418sgjs" path="res://vinyl_fp_horror.tscn" id="1_t0mh1"]
-[ext_resource type="Texture2D" uid="uid://bqqt4fhypn0cv" path="res://images/horror/floor.png" id="3_h2sbk"]
+[ext_resource type="Texture2D" uid="uid://bqqt4fhypn0cv" path="res://Graphics/horror/floor.png" id="3_h2sbk"]
 [ext_resource type="PackedScene" uid="uid://ceda5kwcfsga7" path="res://prefabs/scianahorror1.tscn" id="3_rcakk"]
 [ext_resource type="PackedScene" uid="uid://cn1hrftkd245w" path="res://prefabs/Ass-Monster.tscn" id="5_rcakk"]
+[ext_resource type="Texture2D" uid="uid://ch5174qejtma3" path="res://Graphics/placeholders/Exit_Door.png" id="6_65oui"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_mhcf7"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -41,13 +42,16 @@ size = Vector3(124.37998, 0.17010498, 45.319794)
 [sub_resource type="BoxShape3D" id="BoxShape3D_xrivr"]
 size = Vector3(13.317749, 12.839783, 1)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_b1lj4"]
+size = Vector3(1.9835205, 11.236816, 10.132874)
+
 [node name="Node3D" type="Node3D" unique_id=1669360068]
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=956411499]
 environment = SubResource("Environment_h2sbk")
 
 [node name="Vinyl_FP_Horror" parent="." unique_id=516966861 groups=["player"] instance=ExtResource("1_t0mh1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 47.094448, 10.519531, -38.205994)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 266.3573, 10.519531, -73.559326)
 
 [node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1097329764]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.003075, 5.699582, 81.15874)
@@ -204,7 +208,374 @@ transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -
 [node name="wallonmesh52" parent="walls" unique_id=1265950769 instance=ExtResource("3_rcakk")]
 transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 31.820572, 6.835247, 64.772224)
 
-[node name="oldwalls" type="Node3D" parent="." unique_id=367293144]
+[node name="wallonmesh53" parent="walls" unique_id=503834027 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 93.42521, 6.835247, -78.38983)
+
+[node name="wallonmesh9" parent="walls" unique_id=922047397 instance=ExtResource("3_rcakk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 87.83238, 6.835247, -83.971146)
+
+[node name="wallonmesh12" parent="walls" unique_id=1255883726 instance=ExtResource("3_rcakk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 87.83238, 6.835247, -95.43477)
+
+[node name="wallonmesh54" parent="walls" unique_id=1489211453 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 31.36985, 6.835247, -95.18284)
+
+[node name="wallonmesh55" parent="walls" unique_id=832418273 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 31.440353, 6.835247, -83.7534)
+
+[node name="wallonmesh56" parent="walls" unique_id=852738828 instance=ExtResource("3_rcakk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.24554, 6.835247, -60.887486)
+
+[node name="wallonmesh57" parent="walls" unique_id=115524200 instance=ExtResource("3_rcakk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.18846, 6.835247, -83.971146)
+
+[node name="wallonmesh58" parent="walls" unique_id=799158189 instance=ExtResource("3_rcakk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.18846, 6.835247, -95.43477)
+
+[node name="wallonmesh59" parent="walls" unique_id=880083077 instance=ExtResource("3_rcakk")]
+transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 149.37572, 6.835247, -55.341145)
+
+[node name="wallonmesh60" parent="walls" unique_id=1256680816 instance=ExtResource("3_rcakk")]
+transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 137.88138, 6.835247, -55.341656)
+
+[node name="wallonmesh61" parent="walls" unique_id=2147462417 instance=ExtResource("3_rcakk")]
+transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 172.24113, 6.835247, -55.341145)
+
+[node name="wallonmesh62" parent="walls" unique_id=1197041002 instance=ExtResource("3_rcakk")]
+transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 160.7468, 6.835247, -55.341656)
+
+[node name="wallonmesh63" parent="walls" unique_id=1672783475 instance=ExtResource("3_rcakk")]
+transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 183.69684, 6.835247, -55.341145)
+
+[node name="wallonmesh64" parent="walls" unique_id=1274790336 instance=ExtResource("3_rcakk")]
+transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 149.51727, 6.835247, -91.22142)
+
+[node name="wallonmesh65" parent="walls" unique_id=1510843996 instance=ExtResource("3_rcakk")]
+transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 137.88138, 6.835247, -101.07953)
+
+[node name="wallonmesh66" parent="walls" unique_id=1134301038 instance=ExtResource("3_rcakk")]
+transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 172.24113, 6.835247, -101.07901)
+
+[node name="wallonmesh67" parent="walls" unique_id=1023987766 instance=ExtResource("3_rcakk")]
+transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 160.7468, 6.835247, -101.07953)
+
+[node name="wallonmesh68" parent="walls" unique_id=449954209 instance=ExtResource("3_rcakk")]
+transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 189.4333, 6.835247, -106.64453)
+
+[node name="wallonmesh69" parent="walls" unique_id=439542327 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 189.28688, 6.835247, -72.27942)
+
+[node name="wallonmesh70" parent="walls" unique_id=1017510207 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 189.35739, 6.835247, -60.849983)
+
+[node name="wallonmesh71" parent="walls" unique_id=994240591 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 189.28688, 6.835247, -95.18284)
+
+[node name="wallonmesh72" parent="walls" unique_id=71541538 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 189.35739, 6.835247, -83.7534)
+
+[node name="wallonmesh73" parent="walls" unique_id=171283899 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 149.62599, 6.835247, -80.03429)
+
+[node name="wallonmesh74" parent="walls" unique_id=1003244261 instance=ExtResource("3_rcakk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.03317, 6.835247, -85.6156)
+
+[node name="wallonmesh75" parent="walls" unique_id=473187711 instance=ExtResource("3_rcakk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 155.41736, 6.835247, -85.6156)
+
+[node name="wallonmesh76" parent="walls" unique_id=334109693 instance=ExtResource("3_rcakk")]
+transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 149.33337, 6.835247, -101.07953)
+
+[node name="wallonmesh77" parent="walls" unique_id=1216167581 instance=ExtResource("3_rcakk")]
+transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 168.96364, 6.835247, -76.982056)
+
+[node name="wallonmesh78" parent="walls" unique_id=558598090 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 169.07237, 6.835247, -65.79492)
+
+[node name="wallonmesh79" parent="walls" unique_id=1790313025 instance=ExtResource("3_rcakk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 163.47954, 6.835247, -71.376236)
+
+[node name="wallonmesh80" parent="walls" unique_id=537759974 instance=ExtResource("3_rcakk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 174.86374, 6.835247, -71.376236)
+
+[node name="wallonmesh81" parent="walls" unique_id=371632126 instance=ExtResource("3_rcakk")]
+transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 178.1169, 6.835247, -106.64453)
+
+[node name="wallonmesh82" parent="walls" unique_id=1257334448 instance=ExtResource("3_rcakk")]
+transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 178.1169, 6.835247, -118.12551)
+
+[node name="wallonmesh83" parent="walls" unique_id=220614035 instance=ExtResource("3_rcakk")]
+transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 183.69684, 6.835247, -124.00188)
+
+[node name="wallonmesh84" parent="walls" unique_id=304575123 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 240.97356, 6.835247, -124.215065)
+
+[node name="wallonmesh85" parent="walls" unique_id=788224337 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 229.544, 6.835247, -124.16815)
+
+[node name="wallonmesh86" parent="walls" unique_id=1237113851 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 218.08643, 6.835247, -124.12113)
+
+[node name="wallonmesh87" parent="walls" unique_id=1350029754 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 206.65686, 6.835247, -124.07423)
+
+[node name="wallonmesh88" parent="walls" unique_id=808397132 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 195.19333, 6.835247, -124.02718)
+
+[node name="wallonmesh89" parent="walls" unique_id=1411943507 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 252.35825, 6.835247, -124.215065)
+
+[node name="wallonmesh90" parent="walls" unique_id=320914242 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 240.97356, 6.835247, -112.62208)
+
+[node name="wallonmesh91" parent="walls" unique_id=871749565 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 229.544, 6.835247, -112.575165)
+
+[node name="wallonmesh92" parent="walls" unique_id=299699551 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 218.08643, 6.835247, -112.528145)
+
+[node name="wallonmesh93" parent="walls" unique_id=963035543 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 206.65686, 6.835247, -112.48124)
+
+[node name="wallonmesh94" parent="walls" unique_id=88185585 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 195.19333, 6.835247, -112.4342)
+
+[node name="wallonmesh95" parent="walls" unique_id=260704634 instance=ExtResource("3_rcakk")]
+transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 258.16006, 6.835247, -118.283966)
+
+[node name="wallonmesh96" parent="walls" unique_id=1410147118 instance=ExtResource("3_rcakk")]
+transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 258.16006, 6.835247, -106.90704)
+
+[node name="wallonmesh97" parent="walls" unique_id=433866874 instance=ExtResource("3_rcakk")]
+transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 258.16006, 6.835247, -95.44287)
+
+[node name="wallonmesh98" parent="walls" unique_id=180341286 instance=ExtResource("3_rcakk")]
+transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 246.91464, 6.835247, -106.90704)
+
+[node name="wallonmesh99" parent="walls" unique_id=1019846682 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 252.35825, 6.835247, -89.78792)
+
+[node name="wallonmesh100" parent="walls" unique_id=175301687 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 240.97356, 6.835247, -101.31547)
+
+[node name="wallonmesh101" parent="walls" unique_id=213285780 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 229.544, 6.835247, -101.268555)
+
+[node name="wallonmesh102" parent="walls" unique_id=263582411 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 218.08643, 6.835247, -101.221535)
+
+[node name="wallonmesh103" parent="walls" unique_id=835555566 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 240.97356, 6.835247, -89.77199)
+
+[node name="wallonmesh104" parent="walls" unique_id=1177775784 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 229.544, 6.835247, -89.725075)
+
+[node name="wallonmesh105" parent="walls" unique_id=552598129 instance=ExtResource("3_rcakk")]
+transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 212.65546, 6.835247, -95.365585)
+
+[node name="wallonmesh106" parent="walls" unique_id=1660245762 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 212.45634, 6.835247, -60.977764)
+
+[node name="wallonmesh107" parent="walls" unique_id=1424276850 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 212.52686, 6.835247, -49.54833)
+
+[node name="wallonmesh108" parent="walls" unique_id=1163965345 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 212.45634, 6.835247, -83.88118)
+
+[node name="wallonmesh109" parent="walls" unique_id=1375526954 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 212.52686, 6.835247, -72.45175)
+
+[node name="wallonmesh110" parent="walls" unique_id=1495445858 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 223.68205, 6.835247, -60.977764)
+
+[node name="wallonmesh111" parent="walls" unique_id=2021165996 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 223.68205, 6.835247, -83.88118)
+
+[node name="wallonmesh112" parent="walls" unique_id=613712854 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 223.75256, 6.835247, -72.45175)
+
+[node name="wallonmesh113" parent="walls" unique_id=732916049 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 218.41747, 6.835247, -43.982185)
+
+[node name="wallonmesh114" parent="walls" unique_id=1861585112 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 240.97356, 6.835247, -44.032116)
+
+[node name="wallonmesh115" parent="walls" unique_id=1834906462 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 229.544, 6.835247, -43.985203)
+
+[node name="wallonmesh116" parent="walls" unique_id=1238692894 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 229.544, 6.835247, -55.47581)
+
+[node name="wallonmesh117" parent="walls" unique_id=235744398 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 235.11557, 6.835247, -60.977764)
+
+[node name="wallonmesh118" parent="walls" unique_id=1123222852 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 235.10683, 6.835247, -72.45175)
+
+[node name="wallonmesh119" parent="walls" unique_id=40802240 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 240.77423, 6.835247, -78.060356)
+
+[node name="wallonmesh120" parent="walls" unique_id=1261190165 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 246.41666, 6.835247, -60.977764)
+
+[node name="wallonmesh121" parent="walls" unique_id=1302632972 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 246.48717, 6.835247, -49.54833)
+
+[node name="wallonmesh122" parent="walls" unique_id=2143511513 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 263.27972, 6.835247, -78.11466)
+
+[node name="wallonmesh123" parent="walls" unique_id=401909826 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 251.85017, 6.835247, -78.06775)
+
+[node name="wallonmesh124" parent="walls" unique_id=2047428435 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 263.27972, 6.835247, -66.57118)
+
+[node name="wallonmesh125" parent="walls" unique_id=1882760132 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 251.85017, 6.835247, -66.52427)
+
+[node name="wallonmesh126" parent="walls" unique_id=1471532512 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 268.99445, 6.835247, -60.977764)
+
+[node name="wallonmesh127" parent="walls" unique_id=1053404626 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 268.99445, 6.835247, -83.615524)
+
+[node name="wallonmesh128" parent="walls" unique_id=2086157052 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 286.17938, 6.835247, -55.576973)
+
+[node name="wallonmesh129" parent="walls" unique_id=1594953962 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 274.74985, 6.835247, -55.53006)
+
+[node name="wallonmesh130" parent="walls" unique_id=1458984374 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 286.17938, 6.835247, -89.57134)
+
+[node name="wallonmesh131" parent="walls" unique_id=955540807 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 274.74985, 6.835247, -89.52443)
+
+[node name="wallonmesh132" parent="walls" unique_id=1560802662 instance=ExtResource("3_rcakk")]
+transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 291.8426, 6.835247, -83.902275)
+
+[node name="wallonmesh133" parent="walls" unique_id=1387259386 instance=ExtResource("3_rcakk")]
+transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 291.8426, 6.835247, -72.52535)
+
+[node name="wallonmesh134" parent="walls" unique_id=1092903174 instance=ExtResource("3_rcakk")]
+transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 291.8426, 6.835247, -61.06118)
+
+[node name="wallonmesh135" parent="walls" unique_id=2007009966 instance=ExtResource("3_rcakk")]
+transform = Transform3D(0.9999638, 0, 0.008507444, 0, 1, 0, -0.008507444, 0, 0.9999638, 58.15213, 6.835247, -95.69136)
+
+[node name="wallonmesh136" parent="walls" unique_id=526000190 instance=ExtResource("3_rcakk")]
+transform = Transform3D(0.9999638, 0, 0.008507444, 0, 1, 0, -0.008507444, 0, 0.9999638, 58.249817, 6.835247, -84.20994)
+
+[node name="wallonmesh137" parent="walls" unique_id=1117758447 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.9999638, 0, -0.008507356, 0, 1, 0, 0.008507356, 0, -0.9999638, 69.51109, 6.835247, -95.787994)
+
+[node name="wallonmesh138" parent="walls" unique_id=1266563493 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.9999638, 0, -0.008507356, 0, 1, 0, 0.008507356, 0, -0.9999638, 69.60877, 6.835247, -84.30657)
+
+[node name="wallonmesh139" parent="walls" unique_id=1860582362 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.014675191, 0, 0.99989235, 0, 1, 0, -0.99989235, 0, -0.014675191, 63.974625, 6.835247, -78.67822)
+
+[node name="wallonmesh140" parent="walls" unique_id=2004538215 instance=ExtResource("3_rcakk")]
+transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 48.56909, 6.835247, -65.02982)
+
+[node name="wallonmesh141" parent="walls" unique_id=320217550 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 48.67782, 6.835247, -53.84269)
+
+[node name="wallonmesh142" parent="walls" unique_id=1655749092 instance=ExtResource("3_rcakk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 43.08499, 6.835247, -59.424004)
+
+[node name="wallonmesh143" parent="walls" unique_id=1094216716 instance=ExtResource("3_rcakk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 54.469185, 6.835247, -59.424004)
+
+[node name="wallonmesh144" parent="walls" unique_id=1412918957 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 41.993244, 6.835247, 19.298578)
+
+[node name="wallonmesh145" parent="walls" unique_id=1746703717 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 42.063953, 6.835247, 30.761986)
+
+[node name="wallonmesh146" parent="walls" unique_id=1532360916 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 87.69527, 6.835247, -3.5759792)
+
+[node name="wallonmesh147" parent="walls" unique_id=353665833 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 87.76593, 6.835247, 7.881483)
+
+[node name="wallonmesh148" parent="walls" unique_id=1140349339 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 82.20601, 6.835247, 13.254427)
+
+[node name="wallonmesh149" parent="walls" unique_id=1314535995 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 70.74843, 6.835247, 13.301447)
+
+[node name="wallonmesh150" parent="walls" unique_id=700209630 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 59.318867, 6.835247, 13.348352)
+
+[node name="wallonmesh151" parent="walls" unique_id=1477860702 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 47.85534, 6.835247, 13.395395)
+
+[node name="wallonmesh152" parent="walls" unique_id=597535989 instance=ExtResource("3_rcakk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 87.83238, 12.804859, -14.815681)
+
+[node name="wallonmesh153" parent="walls" unique_id=553400823 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 59.318867, 6.835247, 36.386795)
+
+[node name="wallonmesh154" parent="walls" unique_id=865838228 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 47.85534, 6.835247, 36.433838)
+
+[node name="wallonmesh155" parent="walls" unique_id=32603555 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 48.93385, 6.835247, 48.401615)
+
+[node name="wallonmesh156" parent="walls" unique_id=991421397 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 37.47032, 6.835247, 48.448658)
+
+[node name="wallonmesh157" parent="walls" unique_id=1932405356 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 64.523994, 6.835247, 42.44809)
+
+[node name="wallonmesh158" parent="walls" unique_id=1305954018 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 64.594505, 6.835247, 53.877525)
+
+[node name="wallonmesh159" parent="walls" unique_id=65847436 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 59.028374, 6.835247, 59.554718)
+
+[node name="wallonmesh160" parent="walls" unique_id=1048650558 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 47.564846, 6.835247, 59.60176)
+
+[node name="wallonmesh161" parent="walls" unique_id=1960821722 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 42.01052, 6.835247, 65.37629)
+
+[node name="wallonmesh162" parent="walls" unique_id=83707295 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 47.835766, 6.835247, 71.0132)
+
+[node name="wallonmesh163" parent="walls" unique_id=1900856791 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 26.378752, 6.835247, 70.564476)
+
+[node name="wallonmesh4" parent="walls" unique_id=253441257 instance=ExtResource("3_rcakk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.738098, 6.9990387, 76.39932)
+
+[node name="wallonmesh6" parent="walls" unique_id=1047351086 instance=ExtResource("3_rcakk")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.738098, 6.9990387, 87.87175)
+
+[node name="wallonmesh164" parent="walls" unique_id=417853410 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 30.235569, 6.9990387, 93.59751)
+
+[node name="wallonmesh165" parent="walls" unique_id=440575508 instance=ExtResource("3_rcakk")]
+transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 37.47032, 13.704193, 70.962906)
+
+[node name="wallonmesh166" parent="walls" unique_id=245833639 instance=ExtResource("3_rcakk")]
+transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 103.51111, 6.835247, -78.41103)
+
+[node name="wallonmesh167" parent="walls" unique_id=711613047 instance=ExtResource("3_rcakk")]
+transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 126.376526, 6.835247, -78.41103)
+
+[node name="wallonmesh168" parent="walls" unique_id=715319019 instance=ExtResource("3_rcakk")]
+transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 114.88218, 6.835247, -78.411545)
+
+[node name="wallonmesh169" parent="walls" unique_id=934700515 instance=ExtResource("3_rcakk")]
+transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 103.51111, 6.835247, -66.56945)
+
+[node name="wallonmesh170" parent="walls" unique_id=930811801 instance=ExtResource("3_rcakk")]
+transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 126.376526, 6.835247, -66.56945)
+
+[node name="wallonmesh171" parent="walls" unique_id=1746243640 instance=ExtResource("3_rcakk")]
+transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 114.88218, 6.835247, -66.56996)
 
 [node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=1368369554]
 navigation_mesh = SubResource("NavigationMesh_xrivr")
@@ -251,371 +622,16 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.01213, 0, 20.596464)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.058288574, 5.9198914, 0)
 shape = SubResource("BoxShape3D_xrivr")
 
-[node name="wallonmesh22" parent="." unique_id=503834027 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 93.42521, 6.835247, -78.38983)
-
-[node name="wallonmesh7" parent="." unique_id=922047397 instance=ExtResource("3_rcakk")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 87.83238, 6.835247, -83.971146)
-
-[node name="wallonmesh8" parent="." unique_id=1255883726 instance=ExtResource("3_rcakk")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 87.83238, 6.835247, -95.43477)
-
-[node name="wallonmesh16" parent="." unique_id=1489211453 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 31.36985, 6.835247, -95.18284)
-
-[node name="wallonmesh17" parent="." unique_id=832418273 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 31.440353, 6.835247, -83.7534)
-
-[node name="wallonmesh9" parent="." unique_id=852738828 instance=ExtResource("3_rcakk")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.24554, 6.835247, -60.887486)
-
-[node name="wallonmesh10" parent="." unique_id=115524200 instance=ExtResource("3_rcakk")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.18846, 6.835247, -83.971146)
-
-[node name="wallonmesh11" parent="." unique_id=799158189 instance=ExtResource("3_rcakk")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.18846, 6.835247, -95.43477)
-
-[node name="wallonmesh32" parent="." unique_id=880083077 instance=ExtResource("3_rcakk")]
-transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 149.37572, 6.835247, -55.341145)
-
-[node name="wallonmesh33" parent="." unique_id=1256680816 instance=ExtResource("3_rcakk")]
-transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 137.88138, 6.835247, -55.341656)
-
-[node name="wallonmesh34" parent="." unique_id=2147462417 instance=ExtResource("3_rcakk")]
-transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 172.24113, 6.835247, -55.341145)
-
-[node name="wallonmesh35" parent="." unique_id=1197041002 instance=ExtResource("3_rcakk")]
-transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 160.7468, 6.835247, -55.341656)
-
-[node name="wallonmesh36" parent="." unique_id=1672783475 instance=ExtResource("3_rcakk")]
-transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 183.69684, 6.835247, -55.341145)
-
-[node name="wallonmesh37" parent="." unique_id=1274790336 instance=ExtResource("3_rcakk")]
-transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 149.51727, 6.835247, -91.22142)
-
-[node name="wallonmesh38" parent="." unique_id=1510843996 instance=ExtResource("3_rcakk")]
-transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 137.88138, 6.835247, -101.07953)
-
-[node name="wallonmesh39" parent="." unique_id=1134301038 instance=ExtResource("3_rcakk")]
-transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 172.24113, 6.835247, -101.07901)
-
-[node name="wallonmesh40" parent="." unique_id=1023987766 instance=ExtResource("3_rcakk")]
-transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 160.7468, 6.835247, -101.07953)
-
-[node name="wallonmesh41" parent="." unique_id=449954209 instance=ExtResource("3_rcakk")]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 189.4333, 6.835247, -106.64453)
-
-[node name="wallonmesh18" parent="." unique_id=439542327 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 189.28688, 6.835247, -72.27942)
-
-[node name="wallonmesh19" parent="." unique_id=1017510207 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 189.35739, 6.835247, -60.849983)
-
-[node name="wallonmesh20" parent="." unique_id=994240591 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 189.28688, 6.835247, -95.18284)
-
-[node name="wallonmesh21" parent="." unique_id=71541538 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 189.35739, 6.835247, -83.7534)
-
-[node name="wallonmesh23" parent="." unique_id=171283899 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 149.62599, 6.835247, -80.03429)
-
-[node name="wallonmesh12" parent="." unique_id=1003244261 instance=ExtResource("3_rcakk")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.03317, 6.835247, -85.6156)
-
-[node name="wallonmesh13" parent="." unique_id=473187711 instance=ExtResource("3_rcakk")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 155.41736, 6.835247, -85.6156)
-
-[node name="wallonmesh42" parent="." unique_id=334109693 instance=ExtResource("3_rcakk")]
-transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 149.33337, 6.835247, -101.07953)
-
-[node name="wallonmesh43" parent="." unique_id=1216167581 instance=ExtResource("3_rcakk")]
-transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 168.96364, 6.835247, -76.982056)
-
-[node name="wallonmesh24" parent="." unique_id=558598090 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 169.07237, 6.835247, -65.79492)
-
-[node name="wallonmesh14" parent="." unique_id=1790313025 instance=ExtResource("3_rcakk")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 163.47954, 6.835247, -71.376236)
-
-[node name="wallonmesh15" parent="." unique_id=537759974 instance=ExtResource("3_rcakk")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 174.86374, 6.835247, -71.376236)
-
-[node name="wallonmesh44" parent="." unique_id=371632126 instance=ExtResource("3_rcakk")]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 178.1169, 6.835247, -106.64453)
-
-[node name="wallonmesh46" parent="." unique_id=1257334448 instance=ExtResource("3_rcakk")]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 178.1169, 6.835247, -118.12551)
-
-[node name="wallonmesh47" parent="." unique_id=220614035 instance=ExtResource("3_rcakk")]
-transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 183.69684, 6.835247, -124.00188)
-
-[node name="wallonmesh25" parent="." unique_id=304575123 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 240.97356, 6.835247, -124.215065)
-
-[node name="wallonmesh26" parent="." unique_id=788224337 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 229.544, 6.835247, -124.16815)
-
-[node name="wallonmesh27" parent="." unique_id=1237113851 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 218.08643, 6.835247, -124.12113)
-
-[node name="wallonmesh28" parent="." unique_id=1350029754 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 206.65686, 6.835247, -124.07423)
-
-[node name="wallonmesh29" parent="." unique_id=808397132 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 195.19333, 6.835247, -124.02718)
-
-[node name="wallonmesh30" parent="." unique_id=1411943507 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 252.35825, 6.835247, -124.215065)
-
-[node name="wallonmesh31" parent="." unique_id=320914242 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 240.97356, 6.835247, -112.62208)
-
-[node name="wallonmesh45" parent="." unique_id=871749565 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 229.544, 6.835247, -112.575165)
-
-[node name="wallonmesh48" parent="." unique_id=299699551 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 218.08643, 6.835247, -112.528145)
-
-[node name="wallonmesh49" parent="." unique_id=963035543 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 206.65686, 6.835247, -112.48124)
-
-[node name="wallonmesh50" parent="." unique_id=88185585 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 195.19333, 6.835247, -112.4342)
-
-[node name="wallonmesh52" parent="." unique_id=260704634 instance=ExtResource("3_rcakk")]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 258.16006, 6.835247, -118.283966)
-
-[node name="wallonmesh53" parent="." unique_id=1410147118 instance=ExtResource("3_rcakk")]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 258.16006, 6.835247, -106.90704)
-
-[node name="wallonmesh54" parent="." unique_id=433866874 instance=ExtResource("3_rcakk")]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 258.16006, 6.835247, -95.44287)
-
-[node name="wallonmesh55" parent="." unique_id=180341286 instance=ExtResource("3_rcakk")]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 246.91464, 6.835247, -106.90704)
-
-[node name="wallonmesh51" parent="." unique_id=1019846682 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 252.35825, 6.835247, -89.78792)
-
-[node name="wallonmesh56" parent="." unique_id=175301687 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 240.97356, 6.835247, -101.31547)
-
-[node name="wallonmesh57" parent="." unique_id=213285780 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 229.544, 6.835247, -101.268555)
-
-[node name="wallonmesh58" parent="." unique_id=263582411 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 218.08643, 6.835247, -101.221535)
-
-[node name="wallonmesh59" parent="." unique_id=835555566 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 240.97356, 6.835247, -89.77199)
-
-[node name="wallonmesh60" parent="." unique_id=1177775784 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 229.544, 6.835247, -89.725075)
-
-[node name="wallonmesh62" parent="." unique_id=552598129 instance=ExtResource("3_rcakk")]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 212.65546, 6.835247, -95.365585)
-
-[node name="wallonmesh61" parent="." unique_id=1660245762 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 212.45634, 6.835247, -60.977764)
-
-[node name="wallonmesh63" parent="." unique_id=1424276850 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 212.52686, 6.835247, -49.54833)
-
-[node name="wallonmesh64" parent="." unique_id=1163965345 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 212.45634, 6.835247, -83.88118)
-
-[node name="wallonmesh65" parent="." unique_id=1375526954 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 212.52686, 6.835247, -72.45175)
-
-[node name="wallonmesh66" parent="." unique_id=1495445858 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 223.68205, 6.835247, -60.977764)
-
-[node name="wallonmesh68" parent="." unique_id=2021165996 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 223.68205, 6.835247, -83.88118)
-
-[node name="wallonmesh69" parent="." unique_id=613712854 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 223.75256, 6.835247, -72.45175)
-
-[node name="wallonmesh70" parent="." unique_id=732916049 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 218.41747, 6.835247, -43.982185)
-
-[node name="wallonmesh67" parent="." unique_id=1861585112 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 240.97356, 6.835247, -44.032116)
-
-[node name="wallonmesh71" parent="." unique_id=1834906462 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 229.544, 6.835247, -43.985203)
-
-[node name="wallonmesh72" parent="." unique_id=1238692894 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 229.544, 6.835247, -55.47581)
-
-[node name="wallonmesh73" parent="." unique_id=235744398 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 235.11557, 6.835247, -60.977764)
-
-[node name="wallonmesh74" parent="." unique_id=1123222852 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 235.10683, 6.835247, -72.45175)
-
-[node name="wallonmesh75" parent="." unique_id=40802240 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 240.77423, 6.835247, -78.060356)
-
-[node name="wallonmesh76" parent="." unique_id=1261190165 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 246.41666, 6.835247, -60.977764)
-
-[node name="wallonmesh77" parent="." unique_id=1302632972 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 246.48717, 6.835247, -49.54833)
-
-[node name="wallonmesh78" parent="." unique_id=2143511513 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 263.27972, 6.835247, -78.11466)
-
-[node name="wallonmesh79" parent="." unique_id=401909826 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 251.85017, 6.835247, -78.06775)
-
-[node name="wallonmesh80" parent="." unique_id=2047428435 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 263.27972, 6.835247, -66.57118)
-
-[node name="wallonmesh81" parent="." unique_id=1882760132 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 251.85017, 6.835247, -66.52427)
-
-[node name="wallonmesh82" parent="." unique_id=1471532512 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 268.99445, 6.835247, -60.977764)
-
-[node name="wallonmesh83" parent="." unique_id=1053404626 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 268.99445, 6.835247, -83.615524)
-
-[node name="wallonmesh84" parent="." unique_id=2086157052 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 286.17938, 6.835247, -55.576973)
-
-[node name="wallonmesh85" parent="." unique_id=1594953962 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 274.74985, 6.835247, -55.53006)
-
-[node name="wallonmesh86" parent="." unique_id=1458984374 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 286.17938, 6.835247, -89.57134)
-
-[node name="wallonmesh87" parent="." unique_id=955540807 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 274.74985, 6.835247, -89.52443)
-
-[node name="wallonmesh88" parent="." unique_id=1560802662 instance=ExtResource("3_rcakk")]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 291.8426, 6.835247, -83.902275)
-
-[node name="wallonmesh89" parent="." unique_id=1387259386 instance=ExtResource("3_rcakk")]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 291.8426, 6.835247, -72.52535)
-
-[node name="wallonmesh90" parent="." unique_id=1092903174 instance=ExtResource("3_rcakk")]
-transform = Transform3D(0.9999999, 0, 0, 0, 1, 0, 0, 0, 0.9999999, 291.8426, 6.835247, -61.06118)
-
-[node name="wallonmesh91" parent="." unique_id=2007009966 instance=ExtResource("3_rcakk")]
-transform = Transform3D(0.9999638, 0, 0.008507444, 0, 1, 0, -0.008507444, 0, 0.9999638, 58.15213, 6.835247, -95.69136)
-
-[node name="wallonmesh92" parent="." unique_id=526000190 instance=ExtResource("3_rcakk")]
-transform = Transform3D(0.9999638, 0, 0.008507444, 0, 1, 0, -0.008507444, 0, 0.9999638, 58.249817, 6.835247, -84.20994)
-
-[node name="wallonmesh93" parent="." unique_id=1117758447 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.9999638, 0, -0.008507356, 0, 1, 0, 0.008507356, 0, -0.9999638, 69.51109, 6.835247, -95.787994)
-
-[node name="wallonmesh94" parent="." unique_id=1266563493 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.9999638, 0, -0.008507356, 0, 1, 0, 0.008507356, 0, -0.9999638, 69.60877, 6.835247, -84.30657)
-
-[node name="wallonmesh95" parent="." unique_id=1860582362 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.014675191, 0, 0.99989235, 0, 1, 0, -0.99989235, 0, -0.014675191, 63.974625, 6.835247, -78.67822)
-
-[node name="wallonmesh96" parent="." unique_id=2004538215 instance=ExtResource("3_rcakk")]
-transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 48.56909, 6.835247, -65.02982)
-
-[node name="wallonmesh97" parent="." unique_id=320217550 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 48.67782, 6.835247, -53.84269)
-
-[node name="wallonmesh98" parent="." unique_id=1655749092 instance=ExtResource("3_rcakk")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 43.08499, 6.835247, -59.424004)
-
-[node name="wallonmesh99" parent="." unique_id=1094216716 instance=ExtResource("3_rcakk")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 54.469185, 6.835247, -59.424004)
-
-[node name="wallonmesh100" parent="." unique_id=1412918957 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 41.993244, 6.835247, 19.298578)
-
-[node name="wallonmesh101" parent="." unique_id=1746703717 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 42.063953, 6.835247, 30.761986)
-
-[node name="wallonmesh102" parent="." unique_id=1532360916 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 87.69527, 6.835247, -3.5759792)
-
-[node name="wallonmesh103" parent="." unique_id=353665833 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 87.76593, 6.835247, 7.881483)
-
-[node name="wallonmesh104" parent="." unique_id=1140349339 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 82.20601, 6.835247, 13.254427)
-
-[node name="wallonmesh105" parent="." unique_id=1314535995 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 70.74843, 6.835247, 13.301447)
-
-[node name="wallonmesh106" parent="." unique_id=700209630 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 59.318867, 6.835247, 13.348352)
-
-[node name="wallonmesh107" parent="." unique_id=1477860702 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 47.85534, 6.835247, 13.395395)
-
-[node name="wallonmesh108" parent="." unique_id=597535989 instance=ExtResource("3_rcakk")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 87.83238, 12.804859, -14.815681)
-
-[node name="wallonmesh109" parent="." unique_id=553400823 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 59.318867, 6.835247, 36.386795)
-
-[node name="wallonmesh110" parent="." unique_id=865838228 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 47.85534, 6.835247, 36.433838)
-
-[node name="wallonmesh111" parent="." unique_id=32603555 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 48.93385, 6.835247, 48.401615)
-
-[node name="wallonmesh112" parent="." unique_id=991421397 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 37.47032, 6.835247, 48.448658)
-
-[node name="wallonmesh113" parent="." unique_id=1932405356 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 64.523994, 6.835247, 42.44809)
-
-[node name="wallonmesh114" parent="." unique_id=1305954018 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 64.594505, 6.835247, 53.877525)
-
-[node name="wallonmesh115" parent="." unique_id=65847436 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 59.028374, 6.835247, 59.554718)
-
-[node name="wallonmesh116" parent="." unique_id=1048650558 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 47.564846, 6.835247, 59.60176)
-
-[node name="wallonmesh117" parent="." unique_id=1960821722 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.999981, 0, -0.0061681755, 0, 1, 0, 0.0061681755, 0, -0.999981, 42.01052, 6.835247, 65.37629)
-
-[node name="wallonmesh118" parent="." unique_id=83707295 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 47.835766, 6.835247, 71.0132)
-
-[node name="wallonmesh119" parent="." unique_id=1900856791 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 26.378752, 6.835247, 70.564476)
-
-[node name="wallonmesh" parent="." unique_id=253441257 instance=ExtResource("3_rcakk")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.738098, 6.9990387, 76.39932)
-
-[node name="wallonmesh3" parent="." unique_id=1047351086 instance=ExtResource("3_rcakk")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.738098, 6.9990387, 87.87175)
-
-[node name="wallonmesh2" parent="." unique_id=417853410 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 30.235569, 6.9990387, 93.59751)
-
-[node name="wallonmesh120" parent="." unique_id=440575508 instance=ExtResource("3_rcakk")]
-transform = Transform3D(-0.0041039316, 0, 0.9999916, 0, 1, 0, -0.9999916, 0, -0.0041039316, 37.47032, 13.704193, 70.962906)
-
-[node name="wallonmesh121" parent="." unique_id=245833639 instance=ExtResource("3_rcakk")]
-transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 103.51111, 6.835247, -78.41103)
-
-[node name="wallonmesh122" parent="." unique_id=711613047 instance=ExtResource("3_rcakk")]
-transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 126.376526, 6.835247, -78.41103)
-
-[node name="wallonmesh123" parent="." unique_id=715319019 instance=ExtResource("3_rcakk")]
-transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 114.88218, 6.835247, -78.411545)
-
-[node name="wallonmesh124" parent="." unique_id=934700515 instance=ExtResource("3_rcakk")]
-transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 103.51111, 6.835247, -66.56945)
-
-[node name="wallonmesh125" parent="." unique_id=930811801 instance=ExtResource("3_rcakk")]
-transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 126.376526, 6.835247, -66.56945)
-
-[node name="wallonmesh126" parent="." unique_id=1746243640 instance=ExtResource("3_rcakk")]
-transform = Transform3D(4.47154e-05, 0, 0.9999999, 0, 1, 0, -0.9999999, 0, 4.47154e-05, 114.88218, 6.835247, -66.56996)
+[node name="Exit" type="Area3D" parent="." unique_id=1724376188]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 291.10828, 7.238104, -73.85161)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Sprite3D" type="Sprite3D" parent="Exit" unique_id=315157245]
+transform = Transform3D(-0.0009302337, 0, 0.9999996, 0, 1, 0, -0.9999996, 0, -0.0009302337, 0, 0, 0)
+flip_h = true
+texture = ExtResource("6_65oui")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Exit" unique_id=55809450]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.49176025, -0.7546387, 0.2539978)
+shape = SubResource("BoxShape3D_b1lj4")

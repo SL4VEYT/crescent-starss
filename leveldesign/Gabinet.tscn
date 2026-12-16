@@ -1,15 +1,17 @@
 [gd_scene format=3 uid="uid://c1koib1ee0fcj"]
 
-[ext_resource type="Texture2D" uid="uid://cimev0phvdt87" path="res://images/bg/Cal/bg.png" id="1_1s4p4"]
+[ext_resource type="Texture2D" uid="uid://cimev0phvdt87" path="res://Graphics/bg/Cal/bg.png" id="1_1s4p4"]
 [ext_resource type="Script" uid="uid://donovipmq3odu" path="res://code/Cal's room/Mainbg.cs" id="2_efr5p"]
 [ext_resource type="Shader" uid="uid://o472fa1qiqd8" path="res://code/Cal's room/Gabinet.gdshader" id="2_en16o"]
-[ext_resource type="Texture2D" uid="uid://dkn60025gimkt" path="res://images/bg/Cal/floaties.png" id="2_eqaoc"]
-[ext_resource type="Texture2D" uid="uid://dfwy168r84t5" path="res://images/bg/Cal/coloredfloaties.png" id="3_d3bh3"]
+[ext_resource type="Texture2D" uid="uid://dkn60025gimkt" path="res://Graphics/bg/Cal/floaties.png" id="2_eqaoc"]
+[ext_resource type="Texture2D" uid="uid://dfwy168r84t5" path="res://Graphics/bg/Cal/coloredfloaties.png" id="3_d3bh3"]
 [ext_resource type="Script" uid="uid://bsildykuabico" path="res://code/Cal's room/Coloredfloaties.cs" id="4_d3bh3"]
-[ext_resource type="Texture2D" uid="uid://dvxhfgngiqcyi" path="res://images/bg/Cal/stars1.png" id="4_en16o"]
-[ext_resource type="Texture2D" uid="uid://dmagcjb0y31mg" path="res://images/bg/Cal/stars2.png" id="5_efr5p"]
+[ext_resource type="Texture2D" uid="uid://dvxhfgngiqcyi" path="res://Graphics/bg/Cal/stars1.png" id="4_en16o"]
+[ext_resource type="Texture2D" uid="uid://dmagcjb0y31mg" path="res://Graphics/bg/Cal/stars2.png" id="5_efr5p"]
 [ext_resource type="Script" uid="uid://dcgim1fo8tw7c" path="res://code/Cal's room/Stars_flicker.cs" id="6_en16o"]
-[ext_resource type="Texture2D" uid="uid://cm6qbrgq31mvq" path="res://images/bg/Cal/stars3.png" id="6_p77p2"]
+[ext_resource type="Texture2D" uid="uid://cm6qbrgq31mvq" path="res://Graphics/bg/Cal/stars3.png" id="6_p77p2"]
+[ext_resource type="Texture2D" uid="uid://c8ewhilijbxw5" path="res://Graphics/Cal's room/pokuj_pixel_1.png" id="11_p77p2"]
+[ext_resource type="Texture2D" uid="uid://da4l42qntpbyu" path="res://Graphics/placeholders/Lava_Lamp.webp" id="12_hh8ml"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_d3bh3"]
 shader = ExtResource("2_en16o")
@@ -19,6 +21,8 @@ shader_parameter/scroll_speed = Vector2(0.005, 0.005)
 [node name="Gabinet" type="Node2D" unique_id=1830336202]
 
 [node name="Background" type="Node2D" parent="." unique_id=2026798635]
+position = Vector2(-40, -8.999992)
+scale = Vector2(1.0445318, 1.0445318)
 
 [node name="mainbg" type="Sprite2D" parent="Background" unique_id=58506620]
 position = Vector2(575, 325)
@@ -74,3 +78,23 @@ script = ExtResource("6_en16o")
 Speed = 0.8
 offset = 3.0
 MinAlpha = 0.05
+
+[node name="PokujPixel1" type="Sprite2D" parent="." unique_id=572936286]
+position = Vector2(559, 330)
+scale = Vector2(4.6, 4.6)
+texture = ExtResource("11_p77p2")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1821916110]
+position = Vector2(558, 328)
+zoom = Vector2(0.96, 0.96)
+
+[node name="LavaLamp" type="Sprite2D" parent="." unique_id=269186578]
+position = Vector2(969, 333)
+scale = Vector2(1.72, 1.72)
+texture = ExtResource("12_hh8ml")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1165709888]
+collision_mask = 0
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=269394949]
+polygon = PackedVector2Array(558, 332, 267, 476, 555, 623, 854, 476)

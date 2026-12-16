@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://ceda5kwcfsga7"]
 
-[ext_resource type="Texture2D" uid="uid://bjmpnoca7h68l" path="res://images/horror/wallnew.png" id="1_iwqkb"]
+[ext_resource type="Texture2D" uid="uid://bjmpnoca7h68l" path="res://Graphics/horror/wallnew.png" id="1_iwqkb"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_65oui"]
 albedo_texture = ExtResource("1_iwqkb")

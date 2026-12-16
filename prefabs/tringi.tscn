@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b7nwbo4bffo2k"]
 
 [ext_resource type="Script" uid="uid://b5yvn06d1m2s8" path="res://code/MainSection/Tringi.cs" id="1_eovrv"]
-[ext_resource type="Texture2D" uid="uid://bkw81iopxj0gw" path="res://images/placeholders/137.png" id="2_w6ss8"]
+[ext_resource type="Texture2D" uid="uid://bkw81iopxj0gw" path="res://Graphics/placeholders/137.png" id="2_w6ss8"]
 [ext_resource type="Script" uid="uid://c6vndl68ce8pb" path="res://code/MainSection/Player_detector_reusable.cs" id="2_wf20d"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_xrivr"]
