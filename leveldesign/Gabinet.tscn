@@ -10,11 +10,23 @@
 [ext_resource type="Texture2D" uid="uid://dmagcjb0y31mg" path="res://images/bg/Cal/stars2.png" id="5_efr5p"]
 [ext_resource type="Script" uid="uid://dcgim1fo8tw7c" path="res://code/Cal's room/Stars_flicker.cs" id="6_en16o"]
 [ext_resource type="Texture2D" uid="uid://cm6qbrgq31mvq" path="res://images/bg/Cal/stars3.png" id="6_p77p2"]
+[ext_resource type="Texture2D" uid="uid://dv001kvuicapa" path="res://images/Cal's room/pokuj_pixel_1.png" id="11_77sqr"]
+[ext_resource type="Script" uid="uid://bmmfnwt57y4gw" path="res://code/Cal's room/Small_Obj_Pickup.cs" id="12_4kerl"]
+[ext_resource type="Texture2D" uid="uid://hukrqidhx15h" path="res://images/Cal's room/Lava_Lamp.webp" id="13_wcmk4"]
+[ext_resource type="Script" uid="uid://brdavsic50cav" path="res://code/Cal's room/HitboxKursora.cs" id="14_4kerl"]
+[ext_resource type="Texture2D" uid="uid://bn33lklvwist7" path="res://images/placeholders/Skeleton+Hand+Cursor.webp" id="15_wcmk4"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_d3bh3"]
 shader = ExtResource("2_en16o")
 shader_parameter/opacity = 0.3150000149625
 shader_parameter/scroll_speed = Vector2(0.005, 0.005)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_xrivr"]
+radius = 14.5
+height = 76.99997
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xrivr"]
+radius = 19.0
 
 [node name="Gabinet" type="Node2D" unique_id=1830336202]
 
@@ -74,3 +86,65 @@ script = ExtResource("6_en16o")
 Speed = 0.8
 offset = 3.0
 MinAlpha = 0.05
+
+[node name="PokujPixel1" type="Sprite2D" parent="." unique_id=1359449090]
+position = Vector2(599, 323)
+scale = Vector2(4.5795455, 4.5795455)
+texture = ExtResource("11_77sqr")
+
+[node name="Floor" type="Area2D" parent="." unique_id=1905151834]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Floor" unique_id=507019019]
+position = Vector2(604, 441)
+polygon = PackedVector2Array(107, -61, 279, 28, -7, 172, -293, 27, -5, -117)
+
+[node name="LavaLamp" type="Area2D" parent="." unique_id=1165813330 node_paths=PackedStringArray("middle", "bottomMarker", "FloorArea")]
+position = Vector2(597, 274)
+scale = Vector2(2.0000012, 2.0000012)
+script = ExtResource("12_4kerl")
+Yoffset = -70.0
+middle = NodePath("../TheMiddlePoint")
+bottomMarker = NodePath("Marker2D")
+FloorArea = NodePath("../Floor")
+
+[node name="Hitbox" type="CollisionShape2D" parent="LavaLamp" unique_id=890861765]
+shape = SubResource("CapsuleShape2D_xrivr")
+
+[node name="Sprite" type="Sprite2D" parent="LavaLamp" unique_id=1903703447]
+texture = ExtResource("13_wcmk4")
+
+[node name="Marker2D" type="Marker2D" parent="LavaLamp" unique_id=2144796886]
+position = Vector2(0, 29.999983)
+
+[node name="TheMiddlePoint" type="Marker2D" parent="." unique_id=429462530]
+position = Vector2(599, 186)
+
+[node name="LavaLamp2" type="Area2D" parent="." unique_id=135359659 node_paths=PackedStringArray("middle", "bottomMarker", "FloorArea")]
+position = Vector2(375, 386)
+scale = Vector2(2.0000012, 2.0000012)
+script = ExtResource("12_4kerl")
+Yoffset = -70.0
+middle = NodePath("../TheMiddlePoint")
+bottomMarker = NodePath("Marker2D")
+FloorArea = NodePath("../Floor")
+
+[node name="Hitbox" type="CollisionShape2D" parent="LavaLamp2" unique_id=1838331026]
+shape = SubResource("CapsuleShape2D_xrivr")
+
+[node name="Sprite" type="Sprite2D" parent="LavaLamp2" unique_id=899121836]
+texture = ExtResource("13_wcmk4")
+
+[node name="Marker2D" type="Marker2D" parent="LavaLamp2" unique_id=1849659556]
+position = Vector2(0, 29.999983)
+
+[node name="HitboxKursora" type="Area2D" parent="." unique_id=1176627782]
+collision_layer = 4
+collision_mask = 0
+script = ExtResource("14_4kerl")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitboxKursora" unique_id=1125222843]
+shape = SubResource("CircleShape2D_xrivr")
+
+[node name="Sprite2D" type="Sprite2D" parent="HitboxKursora" unique_id=596443323]
+scale = Vector2(0.045898415, 0.045898415)
+texture = ExtResource("15_wcmk4")
