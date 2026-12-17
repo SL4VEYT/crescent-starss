@@ -6,12 +6,12 @@
 [ext_resource type="PackedScene" uid="uid://cm3miyjlm3ejf" path="res://prefabs/decorative_monkey.tscn" id="3_6uqi0"]
 [ext_resource type="PackedScene" uid="uid://dv8mv5ncr0s40" path="res://prefabs/rubble.tscn" id="4_77dp3"]
 [ext_resource type="PackedScene" uid="uid://3pfe65373iig" path="res://Interface/UI.tscn" id="4_ppyta"]
-[ext_resource type="Texture2D" uid="uid://cfoibu3boj8h3" path="res://Graphics/bg/outofbounds/bg.png" id="5_ykrsh"]
+[ext_resource type="Texture2D" uid="uid://cfoibu3boj8h3" path="res://images/bg/outofbounds/bg.png" id="5_ykrsh"]
 [ext_resource type="Script" uid="uid://dfgrwbvbjk07h" path="res://code/MainSection/Monkey.cs" id="6_77dp3"]
-[ext_resource type="Texture2D" uid="uid://yf6qftsnfh1f" path="res://Graphics/bg/outofbounds/grate1big.png" id="9_00tp4"]
-[ext_resource type="PackedScene" uid="uid://bvqqfflfyml57" path="res://Graphics/bg/outofbounds/the_cube.blend" id="9_xersf"]
-[ext_resource type="Texture2D" uid="uid://kvhqa6qmy846" path="res://Graphics/bg/outofbounds/grate3big.png" id="10_77dp3"]
-[ext_resource type="Texture2D" uid="uid://dbbbsteunspbf" path="res://Graphics/bg/outofbounds/grate2big.png" id="11_77dp3"]
+[ext_resource type="Texture2D" uid="uid://yf6qftsnfh1f" path="res://images/bg/outofbounds/grate1big.png" id="9_00tp4"]
+[ext_resource type="PackedScene" uid="uid://bvqqfflfyml57" path="res://images/bg/outofbounds/the_cube.blend" id="9_xersf"]
+[ext_resource type="Texture2D" uid="uid://kvhqa6qmy846" path="res://images/bg/outofbounds/grate3big.png" id="10_77dp3"]
+[ext_resource type="Texture2D" uid="uid://dbbbsteunspbf" path="res://images/bg/outofbounds/grate2big.png" id="11_77dp3"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_xrivr"]
 

@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://d0n6natleuyf2"]
 
 [ext_resource type="Script" uid="uid://cpvk0lbibyn51" path="res://code/MainSection/Vinyl.cs" id="1_igrnc"]
-[ext_resource type="Texture2D" uid="uid://b4eei6e7gyw4k" path="res://Graphics/placeholders/spritesheet.png" id="2_uvp5k"]
+[ext_resource type="Texture2D" uid="uid://b4eei6e7gyw4k" path="res://images/placeholders/spritesheet.png" id="2_uvp5k"]
 [ext_resource type="Script" uid="uid://xxy2ifegb8l5" path="res://code/MainSection/Skills.cs" id="3_uvp5k"]
 [ext_resource type="Script" uid="uid://dqsiudcidcgww" path="res://code/MainSection/HealthManager.cs" id="4_qgxnm"]
 [ext_resource type="Script" uid="uid://bpit1qnkesg77" path="res://code/MainSection/CombatManager.cs" id="5_25v17"]

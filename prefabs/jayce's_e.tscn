@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b0fv64q7j0wf5"]
 
 [ext_resource type="Script" uid="uid://bpywm0ec2m4t5" path="res://code/MainSection/JaycesE.cs" id="1_e824y"]
-[ext_resource type="Texture2D" uid="uid://vnt5eiujaj1s" path="res://Graphics/Vinyl/laser.png" id="2_e824y"]
+[ext_resource type="Texture2D" uid="uid://vnt5eiujaj1s" path="res://images/Vinyl/laser.png" id="2_e824y"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_e824y"]
 size = Vector3(1, 5.112854, 5.505615)

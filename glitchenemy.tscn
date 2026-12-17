@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://6j6xq8x3q8qp"]
 
-[ext_resource type="Texture2D" uid="uid://bnuwg2ad6ask1" path="res://Graphics/enemies/glitch.png" id="1_d254i"]
+[ext_resource type="Texture2D" uid="uid://bnuwg2ad6ask1" path="res://images/enemies/glitch.png" id="1_d254i"]
 [ext_resource type="Script" uid="uid://yc623ye1si2o" path="res://code/MainSection/Glitchenemy.cs" id="1_hod6c"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_xrivr"]

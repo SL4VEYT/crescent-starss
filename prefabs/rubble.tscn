@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dv8mv5ncr0s40"]
 
-[ext_resource type="Texture2D" uid="uid://do4geg0ku6iyn" path="res://Graphics/placeholders/rubble.png" id="1_uwciv"]
+[ext_resource type="Texture2D" uid="uid://do4geg0ku6iyn" path="res://images/placeholders/rubble.png" id="1_uwciv"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_xrivr"]
 size = Vector3(5.7227783, 3.7387695, 1)
