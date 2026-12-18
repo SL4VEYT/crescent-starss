@@ -22,6 +22,7 @@ public partial class Vinyl : CharacterBody3D
         public override void _Ready()
     {
         combatManager = GetNode<CombatManager>("CombatManager");
+        Input.MouseMode = Input.MouseModeEnum.Visible;
     }
     private void FindColliders(Node root)
 {

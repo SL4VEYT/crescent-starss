@@ -21,17 +21,12 @@ public partial class Anomally_get_to_horror : Area3D
         Position += Vector3.Left * _speed * (float)delta;
         }
     }
-    private void Chase()
-    {
-        
-    }
-
 	private void OnBodyEntered(Node3D body)
     {
 
     if (body.IsInGroup("player"))
     {
-        Error result = GetTree().ChangeSceneToFile("res://leveldesign/horrorsegment.tscn");
+        Error result = GetTree().ChangeSceneToFile(TargetScenePath);
 	}
 
     }

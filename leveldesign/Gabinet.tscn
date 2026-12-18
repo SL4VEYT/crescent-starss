@@ -15,6 +15,7 @@
 [ext_resource type="Texture2D" uid="uid://hukrqidhx15h" path="res://images/Cal's room/Lava_Lamp.webp" id="13_wcmk4"]
 [ext_resource type="Script" uid="uid://brdavsic50cav" path="res://code/Cal's room/HitboxKursora.cs" id="14_4kerl"]
 [ext_resource type="Texture2D" uid="uid://bn33lklvwist7" path="res://images/placeholders/Skeleton+Hand+Cursor.webp" id="15_wcmk4"]
+[ext_resource type="PackedScene" uid="uid://cm3tarytucf5f" path="res://Dialogues.tscn" id="16_krueb"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_d3bh3"]
 shader = ExtResource("2_en16o")
@@ -148,3 +149,6 @@ shape = SubResource("CircleShape2D_xrivr")
 [node name="Sprite2D" type="Sprite2D" parent="HitboxKursora" unique_id=596443323]
 scale = Vector2(0.045898415, 0.045898415)
 texture = ExtResource("15_wcmk4")
+
+[node name="CanvasLayer" parent="." unique_id=832755425 instance=ExtResource("16_krueb")]
+visible = false
