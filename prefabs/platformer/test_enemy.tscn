@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://hswpq6sphcbo"]
+
+[ext_resource type="Script" uid="uid://boua1rrciayxj" path="res://code/MainSection/Enemy.cs" id="1_8vpbc"]
+[ext_resource type="Texture2D" uid="uid://mfyyeb3epfp3" path="res://images/Out_of_Bounds/enemies/cardboard_guy/cardboard.png" id="2_8vpbc"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_xrivr"]
+
+[node name="RigidBody3D" type="RigidBody3D" unique_id=585465522 groups=["enemy"]]
+collision_layer = 4
+script = ExtResource("1_8vpbc")
+health = 25
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2026437877]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.72004867, 0)
+shape = SubResource("CapsuleShape3D_xrivr")
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1882392099]
+transform = Transform3D(0.16595502, 0, 0, 0, 0.172686, 0, 0, 0, 1, 0.039975792, 0.55896413, 0)
+texture = ExtResource("2_8vpbc")

@@ -21,6 +21,7 @@ public partial class Vinyl : CharacterBody3D
     private readonly List<Node3D> _colliders = new();
         public override void _Ready()
     {
+
         combatManager = GetNode<CombatManager>("CombatManager");
         Input.MouseMode = Input.MouseModeEnum.Visible;
     }

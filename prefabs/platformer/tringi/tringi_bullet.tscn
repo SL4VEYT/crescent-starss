@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://crsjo4t4nq26"]
+
+[ext_resource type="Texture2D" uid="uid://bn33lklvwist7" path="res://images/placeholders/Skeleton+Hand+Cursor.webp" id="1_2p0fi"]
+[ext_resource type="Script" uid="uid://droscunp7n50d" path="res://code/MainSection/TringiBullet.cs" id="1_c52cw"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_xrivr"]
+radius = 0.6240403
+
+[node name="Tringi_bullet" type="RigidBody3D" unique_id=777959612]
+collision_layer = 64
+collision_mask = 7
+mass = 0.001
+gravity_scale = 0.001
+script = ExtResource("1_c52cw")
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1890167325]
+transform = Transform3D(0.09479231, 0, 0, 0, 0.09479231, 0, 0, 0, 1, 0, 0, 0)
+texture = ExtResource("1_2p0fi")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1401954310]
+shape = SubResource("SphereShape3D_xrivr")

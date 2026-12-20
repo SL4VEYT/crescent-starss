@@ -2,9 +2,9 @@
 
 [ext_resource type="PackedScene" uid="uid://bfg30e418sgjs" path="res://vinyl_fp_horror.tscn" id="1_t0mh1"]
 [ext_resource type="Texture2D" uid="uid://bqqt4fhypn0cv" path="res://images/horror/floor.png" id="3_h2sbk"]
-[ext_resource type="PackedScene" uid="uid://ceda5kwcfsga7" path="res://prefabs/scianahorror1.tscn" id="3_rcakk"]
+[ext_resource type="PackedScene" uid="uid://ceda5kwcfsga7" path="res://prefabs/horror/scianahorror1.tscn" id="3_rcakk"]
 [ext_resource type="Script" uid="uid://bukni8bovncgt" path="res://code/Horror-Section/Anomally_get_to_horror.cs" id="5_65oui"]
-[ext_resource type="PackedScene" uid="uid://cn1hrftkd245w" path="res://prefabs/Ass-Monster.tscn" id="5_rcakk"]
+[ext_resource type="PackedScene" uid="uid://cn1hrftkd245w" path="res://prefabs/horror/Ass-Monster.tscn" id="5_rcakk"]
 [ext_resource type="Texture2D" uid="uid://ch5174qejtma3" path="res://images/placeholders/Exit_Door.png" id="6_w8cl1"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_mhcf7"]

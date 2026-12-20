@@ -1,18 +1,18 @@
 [gd_scene format=3 uid="uid://c2ycoa8rbalhh"]
 
 [ext_resource type="PackedScene" uid="uid://d0n6natleuyf2" path="res://vinyl.tscn" id="1_q3rnq"]
-[ext_resource type="PackedScene" uid="uid://hswpq6sphcbo" path="res://prefabs/test_enemy.tscn" id="2_cnbba"]
+[ext_resource type="PackedScene" uid="uid://hswpq6sphcbo" path="res://prefabs/platformer/test_enemy.tscn" id="2_cnbba"]
 [ext_resource type="Script" uid="uid://b8mej5mwn5cvc" path="res://code/MainSection/MainCamera.cs" id="2_jdwfr"]
-[ext_resource type="PackedScene" uid="uid://dv8mv5ncr0s40" path="res://prefabs/rubble.tscn" id="3_aw5bv"]
+[ext_resource type="PackedScene" uid="uid://dv8mv5ncr0s40" path="res://prefabs/platformer/rubble.tscn" id="3_aw5bv"]
 [ext_resource type="PackedScene" uid="uid://3pfe65373iig" path="res://Interface/UI.tscn" id="4_g4uva"]
 [ext_resource type="Script" uid="uid://bukni8bovncgt" path="res://code/Horror-Section/Anomally_get_to_horror.cs" id="5_8225s"]
 [ext_resource type="Script" uid="uid://hbwb6trjf8vi" path="res://code/Horror-Section/Thethingspawningtheannomaly.cs" id="5_n870m"]
 [ext_resource type="PackedScene" uid="uid://6j6xq8x3q8qp" path="res://glitchenemy.tscn" id="6_5tisb"]
-[ext_resource type="Texture2D" uid="uid://bnuwg2ad6ask1" path="res://images/enemies/glitch.png" id="6_n870m"]
-[ext_resource type="Texture2D" uid="uid://vod2eqq5rtl6" path="res://images/textures/unnamed.jpg" id="9_3hd4m"]
+[ext_resource type="Texture2D" uid="uid://bnuwg2ad6ask1" path="res://images/Out_of_Bounds/enemies/DVD_glitch/glitch.png" id="6_n870m"]
+[ext_resource type="Texture2D" uid="uid://vod2eqq5rtl6" path="res://images/Out_of_Bounds/textures/unnamed.jpg" id="9_3hd4m"]
 [ext_resource type="Script" uid="uid://dhe0gqvsbhxfw" path="res://code/MainSection/Semi_Platform.cs" id="9_f82bs"]
-[ext_resource type="PackedScene" uid="uid://b0fv64q7j0wf5" path="res://prefabs/jayce's_e.tscn" id="10_x5qou"]
-[ext_resource type="PackedScene" uid="uid://b7nwbo4bffo2k" path="res://prefabs/tringi.tscn" id="12_h1yce"]
+[ext_resource type="PackedScene" uid="uid://b0fv64q7j0wf5" path="res://prefabs/platformer/Vinyl/jayce's_e.tscn" id="10_x5qou"]
+[ext_resource type="PackedScene" uid="uid://b7nwbo4bffo2k" path="res://prefabs/platformer/tringi/tringi.tscn" id="12_h1yce"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_iyd11"]
 emission_enabled = true
@@ -128,7 +128,7 @@ size = Vector3(1, 13.008911, 19.85907)
 [node name="LevelDesign" type="Node3D" unique_id=2066610534]
 
 [node name="Vinyl" parent="." unique_id=1380560499 instance=ExtResource("1_q3rnq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 43.06546, 5.16325, -1.0000038)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -134.87192, -52.291454, -1.0000038)
 JumpVelocity = 10.0
 
 [node name="Camera3D" type="Camera3D" parent="Vinyl" unique_id=835157800]
@@ -647,7 +647,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.463442, 4.002161, -0.87771
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -143.30264, -53.689617, -1.0969945)
 
 [node name="Tringi2" parent="." unique_id=877510310 instance=ExtResource("12_h1yce")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -123.3735, -53.851673, -1.2052827)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -105.483696, -47.496662, -1.2052827)
 
 [node name="Invisible_wall" type="Area3D" parent="." unique_id=221361739]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 54.59475, -6.0545635, -1.6503277)

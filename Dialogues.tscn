@@ -1,46 +1,69 @@
 [gd_scene format=3 uid="uid://cm3tarytucf5f"]
 
 [ext_resource type="Texture2D" uid="uid://bcv2joeefybra" path="res://images/Dialogues/diaalogue_bg.png" id="1_c6eye"]
+[ext_resource type="FontFile" uid="uid://cgo8wxft2r0iw" path="res://fonts/Bubble Sans 1.01.otf" id="2_tbt53"]
 [ext_resource type="Texture2D" uid="uid://dfrd5ahfacsaa" path="res://images/Dialogues/Vinyl_flustered.png" id="2_xgiao"]
-[ext_resource type="Texture2D" uid="uid://bx1asxrq5i7yk" path="res://images/Dialogues/bialyleb.png" id="3_tbt53"]
+[ext_resource type="Texture2D" uid="uid://dvf2uyso8wrgo" path="res://images/Dialogues/bialyleb.png" id="3_tbt53"]
+[ext_resource type="Texture2D" uid="uid://c006gwvtxnuyu" path="res://images/Dialogues/niebieskileb.png" id="5_tbt53"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_xrivr"]
+font = ExtResource("2_tbt53")
+font_size = 30
+font_color = Color(0.05882353, 0, 0.6, 1)
+outline_size = 10
 
 [node name="CanvasLayer" type="CanvasLayer" unique_id=832755425]
 
-[node name="BG" type="TextureRect" parent="." unique_id=615534775]
+[node name="BG_Vinyl" type="TextureRect" parent="." unique_id=615534775]
 z_index = -2
-offset_left = 5.0
-offset_top = 276.0
-offset_right = 1285.0
-offset_bottom = 883.0
-scale = Vector2(0.7305548, 0.7305548)
+offset_left = 6.0
+offset_top = 377.0
+offset_right = 1286.0
+offset_bottom = 984.0
+scale = Vector2(0.5009912, 0.5009912)
 texture = ExtResource("1_c6eye")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=320272569]
-offset_left = 54.000008
-offset_top = 406.0
-offset_right = 319.0
-offset_bottom = 666.0
-scale = Vector2(0.74662316, 0.74662316)
+[node name="DialogueItself" type="RichTextLabel" parent="." unique_id=2015701280]
+offset_left = 250.23352
+offset_top = 481.93826
+offset_right = 288.23352
+offset_bottom = 481.93826
+scale = Vector2(0.6857681, 0.6857681)
 
-[node name="Character" type="TextureRect" parent="HBoxContainer" unique_id=1223429601]
-layout_mode = 2
+[node name="Vinyl_name" type="Label" parent="." unique_id=251977961]
+offset_left = 45.0
+offset_top = 431.00006
+offset_right = 127.0
+offset_bottom = 465.00006
+rotation = -0.017139282
+scale = Vector2(0.6857681, 0.6857681)
+size_flags_vertical = 0
+text = "Vinyl"
+label_settings = SubResource("LabelSettings_xrivr")
+
+[node name="Vinyl_Face" type="TextureRect" parent="." unique_id=1223429601]
+offset_left = 40.0
+offset_top = 445.99997
+offset_right = 300.0
+offset_bottom = 706.0
+scale = Vector2(0.6857681, 0.6857681)
 texture = ExtResource("2_xgiao")
+metadata/_edit_group_ = true
 
-[node name="CharacterWhite" type="TextureRect" parent="HBoxContainer/Character" unique_id=1669626326]
+[node name="bialyleb" type="TextureRect" parent="Vinyl_Face" unique_id=1879848431]
 z_index = -1
 layout_mode = 0
-offset_left = -88.0
-offset_top = -181.0
-offset_right = 1192.0
-offset_bottom = 426.0
+offset_left = -72.12501
+offset_top = -69.93826
+offset_right = 327.875
+offset_bottom = 330.06174
 texture = ExtResource("3_tbt53")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer" unique_id=156476628]
-layout_mode = 2
-
-[node name="CharacterName" type="RichTextLabel" parent="HBoxContainer/VBoxContainer" unique_id=1810918062]
-layout_mode = 2
-text = "Calioppe"
-
-[node name="DialogueItself" type="RichTextLabel" parent="HBoxContainer/VBoxContainer" unique_id=2015701280]
-layout_mode = 2
+[node name="niebieskiVinyl" type="TextureRect" parent="Vinyl_Face" unique_id=1534211496]
+z_index = -2
+layout_mode = 0
+offset_left = -65.12501
+offset_top = -74.93826
+offset_right = 334.875
+offset_bottom = 325.06174
+texture = ExtResource("5_tbt53")

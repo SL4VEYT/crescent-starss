@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Crescent Stars"
-run/main_scene="uid://c1koib1ee0fcj"
+run/main_scene="uid://c6o2knbl6mhh8"
 config/features=PackedStringArray("4.7", "C#", "Forward Plus")
 config/icon="res://otherstuff/icon.svg"
 
@@ -92,6 +92,7 @@ crouch={
 3d_physics/layer_4="projectiles"
 3d_physics/layer_5="melee_hits"
 3d_physics/layer_6="Invisible_walls"
+3d_physics/layer_7="enemy_projectiles"
 
 [physics]
 

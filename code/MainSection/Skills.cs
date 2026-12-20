@@ -4,7 +4,7 @@ using System;
 public partial class Skills : Node3D
 {
 	 [Export] public Marker3D fireballSpawnPoint;
-	private PackedScene fireballScene = GD.Load<PackedScene>("res://prefabs/fireball.tscn");
+	private PackedScene fireballScene = GD.Load<PackedScene>("res://prefabs/platformer/Vinyl/fireball.tscn");
 
 	public override void _Process(double delta)
 	{

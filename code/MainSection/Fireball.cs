@@ -7,7 +7,7 @@ public partial class Fireball : Area3D
   [Export] public float Speed = 15.0f;
   [Export] public int currentDamage;
    private Vector3 direction = Vector3.Right;
-   private PackedScene explosionScene = GD.Load<PackedScene>("res://prefabs/explosion.tscn"); //reference to the explosion
+   private PackedScene explosionScene = GD.Load<PackedScene>("res://prefabs/platformer/Vinyl/explosion.tscn"); //reference to the explosion
    private HashSet<Node3D> _hitTargetsThisSwing = new HashSet<Node3D>(); //no fucking idea, but it worked in the other script so now its here
 		public override void _Ready()
 	{
