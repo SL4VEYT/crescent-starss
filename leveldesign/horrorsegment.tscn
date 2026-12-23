@@ -52,7 +52,7 @@ size = Vector3(6.7801514, 15.29895, 1)
 environment = SubResource("Environment_h2sbk")
 
 [node name="Vinyl_FP_Horror" parent="." unique_id=516966861 groups=["player"] instance=ExtResource("1_t0mh1")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 271.17166, 10.519531, -71.125)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 38.02121, 9.672513, 83.418304)
 
 [node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1097329764]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 37.003075, 5.699582, 81.15874)
@@ -61,7 +61,6 @@ omni_range = 22.560263
 
 [node name="TheAnnomaly" parent="." unique_id=1401760308 node_paths=PackedStringArray("PatrolPoints") instance=ExtResource("5_rcakk")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 70.677246, 7.771087, -65.29859)
-CameraPathInPlayer = NodePath("")
 PatrolPoints = [NodePath("../NavigationRegion3D/podloga/Marker3D"), NodePath("../NavigationRegion3D/podloga/Marker3D2"), NodePath("../NavigationRegion3D/podloga/Marker3D3"), NodePath("../NavigationRegion3D/podloga/Marker3D4"), NodePath("../NavigationRegion3D/podloga/Marker3D5"), NodePath("../NavigationRegion3D/podloga/Marker3D6"), NodePath("../NavigationRegion3D/podloga/Marker3D7")]
 
 [node name="walls" type="Node3D" parent="." unique_id=115364271]
@@ -629,7 +628,7 @@ transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 291.
 collision_layer = 0
 collision_mask = 2
 script = ExtResource("5_65oui")
-TargetScenePath = "uid://c2ycoa8rbalhh"
+TargetScenePath = "uid://c1koib1ee0fcj"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="ExitDoor" unique_id=1635262008]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.031188965, 7.149475, 0)

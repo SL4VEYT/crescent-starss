@@ -32,7 +32,6 @@ radius = 19.0
 [node name="Gabinet" type="Node2D" unique_id=1830336202]
 
 [node name="CanvasLayer" parent="." unique_id=832755425 instance=ExtResource("16_krueb")]
-visible = false
 
 [node name="Background" type="Node2D" parent="." unique_id=2026798635]
 
